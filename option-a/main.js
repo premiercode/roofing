@@ -138,10 +138,15 @@
     menu.addEventListener("click", function (e) {
       if (e.target.closest("a")) { menu.removeAttribute("open"); }
     });
+    // Close the menu when focus leaves it, so focus never lands on content hidden under the panel
+    menu.addEventListener("focusout", function (e) {
+      if (!menu.contains(e.relatedTarget)) { menu.removeAttribute("open"); }
+    });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && menu.hasAttribute("open")) {
+        var inside = menu.contains(document.activeElement);
         menu.removeAttribute("open");
-        menu.querySelector("summary").focus();
+        if (inside) { menu.querySelector("summary").focus(); }
       }
     });
   }

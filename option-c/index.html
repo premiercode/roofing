@@ -100,7 +100,7 @@
                      poster="../assets/video/storm-clouds-poster.webp" width="1280" height="720" aria-hidden="true">
                 <source src="../assets/video/storm-clouds-720.mp4" type="video/mp4">
               </video>
-              <button class="storm-fig__toggle js-only" type="button" aria-pressed="false" data-video-toggle>
+              <button class="storm-fig__toggle js-only" type="button" data-video-toggle>
                 <span class="sr-only" data-toggle-label>Pause the storm video</span>
                 <svg class="icon icon--pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>
                 <svg class="icon icon--play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>
@@ -323,12 +323,12 @@
 
           <div class="warr__pair reveal">
             <div class="warr__col">
-              <p class="mono-head">Manufacturer warranty</p>
+              <h3 class="mono-head">Manufacturer warranty</h3>
               <p class="warr__big">Covers the <em>product.</em></p>
               <p>The shingle maker&rsquo;s warranty covers the materials themselves.</p>
             </div>
             <div class="warr__col">
-              <p class="mono-head">Workmanship warranty</p>
+              <h3 class="mono-head">Workmanship warranty</h3>
               <p class="warr__big">Covers the <em>installation.</em></p>
               <p>Our warranty covers how the roof was put on. You get in writing what it covers and what would void it.</p>
             </div>
@@ -475,6 +475,7 @@
 
         <form class="order" id="inspection-form" novalidate aria-labelledby="form-title">
           <p id="form-title" class="order__title"><span class="mono">Form 1</span> Inspection request <span class="tag">Preview</span></p>
+          <p class="order__note">All fields are required unless marked optional.</p>
 
           <div class="field">
             <label for="f-name">Name</label>
@@ -486,17 +487,17 @@
               <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
             </div>
             <div class="field">
-              <label for="f-email">Email</label>
+              <label for="f-email">Email <span class="opt">(optional)</span></label>
               <input id="f-email" name="email" type="email" autocomplete="email">
             </div>
           </div>
           <div class="field">
-            <label for="f-address">Address</label>
+            <label for="f-address">Address <span class="opt">(optional)</span></label>
             <input id="f-address" name="address" type="text" autocomplete="street-address">
           </div>
 
           <fieldset class="choice">
-            <legend>Is the roof leaking now?</legend>
+            <legend>Is the roof leaking now? <span class="opt">(optional)</span></legend>
             <div class="choice__opts">
               <label><input type="radio" name="leaking" value="yes"> <span>Yes</span></label>
               <label><input type="radio" name="leaking" value="no"> <span>No</span></label>
@@ -509,7 +510,7 @@
           </div>
 
           <fieldset class="choice">
-            <legend>Insurance claim filed?</legend>
+            <legend>Insurance claim filed? <span class="opt">(optional)</span></legend>
             <div class="choice__opts">
               <label><input type="radio" name="claim" value="yes"> <span>Yes</span></label>
               <label><input type="radio" name="claim" value="no"> <span>No</span></label>
@@ -518,7 +519,7 @@
           </fieldset>
 
           <fieldset class="choice">
-            <legend>Preferred inspection time</legend>
+            <legend>Preferred inspection time <span class="opt">(optional)</span></legend>
             <div class="choice__opts">
               <label><input type="radio" name="preferred_time" value="morning"> <span>Morning</span></label>
               <label><input type="radio" name="preferred_time" value="afternoon"> <span>Afternoon</span></label>
@@ -537,7 +538,7 @@
 
           <button class="btn btn--clay btn--lg btn--block" type="button" data-preview-submit>Schedule a free roof inspection</button>
           <p class="order__static">Preview only. Nothing is sent.</p>
-          <p class="order__status" aria-live="polite" data-form-status></p>
+          <p class="order__status" role="status" aria-live="polite" data-form-status></p>
         </form>
       </div>
     </section>

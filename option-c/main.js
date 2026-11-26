@@ -15,7 +15,7 @@
 
   function setToggle(paused) {
     if (!toggle) return;
-    toggle.setAttribute("aria-pressed", paused ? "true" : "false");
+    toggle.dataset.paused = paused ? "true" : "false";
     toggleLabel.textContent = paused ? "Play the storm video" : "Pause the storm video";
   }
 

@@ -168,7 +168,7 @@
               <span class="source">Source: National Weather Service Fort Worth.</span>
             </li>
             <li class="fear__fact reveal">
-              <span class="fear__fact-big">5.25&Prime;</span>
+              <span class="fear__fact-big">5.25<span aria-hidden="true">&Prime;</span><span class="visually-hidden"> inch</span></span>
               hail fell on Wylie on April 11, 2016, a record for the National Weather Service Fort Worth area. About 80% of Wylie homes were affected.
               <span class="source">Source: National Weather Service Fort Worth.</span>
             </li>
@@ -535,7 +535,7 @@
 
           <div class="field-row">
             <fieldset class="choice">
-              <legend>Is the roof leaking now?</legend>
+              <legend>Is the roof leaking now? <span class="opt">(optional)</span></legend>
               <div class="seg seg--2">
                 <input type="radio" id="leak-yes" name="leaking" value="yes"><label for="leak-yes">Yes</label>
                 <input type="radio" id="leak-no" name="leaking" value="no"><label for="leak-no">No</label>
@@ -548,7 +548,7 @@
           </div>
 
           <fieldset class="choice">
-            <legend>Insurance claim filed?</legend>
+            <legend>Insurance claim filed? <span class="opt">(optional)</span></legend>
             <div class="seg seg--3">
               <input type="radio" id="claim-yes" name="claim_filed" value="yes"><label for="claim-yes">Yes</label>
               <input type="radio" id="claim-no" name="claim_filed" value="no"><label for="claim-no">No</label>
@@ -557,7 +557,7 @@
           </fieldset>
 
           <fieldset class="choice">
-            <legend>Preferred inspection time</legend>
+            <legend>Preferred inspection time <span class="opt">(optional)</span></legend>
             <div class="seg seg--3">
               <input type="radio" id="time-am" name="preferred_time" value="morning"><label for="time-am">Morning</label>
               <input type="radio" id="time-pm" name="preferred_time" value="afternoon"><label for="time-pm">Afternoon</label>
@@ -576,7 +576,7 @@
 
           <button class="btn btn--sun btn--lg btn--block" type="button" id="formSubmit">Schedule a free roof inspection</button>
           <p class="form__static">Preview only. Nothing is sent.</p>
-          <p class="form__status" id="formStatus" aria-live="polite"></p>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -590,16 +590,16 @@
         <p class="site-footer__fict">Fictional company for a design preview.</p>
       </div>
       <div>
-        <p class="site-footer__h">Contact</p>
+        <h2 class="site-footer__h">Contact</h2>
         <p><a href="tel:+19725550154">(972) 555-0154</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
         <p>Based in Plano, TX. Service area only.</p>
       </div>
       <div>
-        <p class="site-footer__h">Service area</p>
+        <h2 class="site-footer__h">Service area</h2>
         <p>Plano, Richardson, Allen, Murphy, Wylie, Garland and Sachse.</p>
       </div>
       <div>
-        <p class="site-footer__h">Fine print</p>
+        <h2 class="site-footer__h">Fine print</h2>
         <p>Photos are royalty-free stock. See <a href="../credits.html">photo credits</a>.</p>
         <p>&copy; 2026 Blackland Gable Roofing &amp; Exteriors (Sample).</p>
       </div>

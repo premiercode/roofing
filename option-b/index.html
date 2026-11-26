@@ -50,7 +50,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
           <span class="header-phone-num">(972) 555-0154</span>
         </a>
-        <a class="btn btn-primary btn-sm header-cta" href="#inspection"><span class="cta-long">Schedule a free roof inspection</span><span class="cta-short" aria-hidden="true">Free inspection</span></a>
+        <a class="btn btn-primary btn-sm header-cta" href="#inspection"><span class="cta-long">Schedule a free roof inspection</span><span class="cta-short">Free inspection</span></a>
       </div>
     </div>
   </header>
@@ -100,7 +100,7 @@
                    poster="../assets/video/storm-clouds-poster.webp" aria-hidden="true" tabindex="-1">
               <source src="../assets/video/storm-clouds-720.mp4" type="video/mp4">
             </video>
-            <button class="video-toggle" type="button" aria-pressed="false" hidden>
+            <button class="video-toggle" type="button" hidden>
               <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
               <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5l11 7-11 7z"/></svg>
               <span class="video-toggle-label">Pause storm video</span>
@@ -251,7 +251,7 @@
                  srcset="../assets/img/home-brick-suburban-02-800.webp 800w, ../assets/img/home-brick-suburban-02-1600.webp 1600w, ../assets/img/home-brick-suburban-02-2400.webp 2400w"
                  sizes="(min-width: 640px) 80vw, 200vw"
                  width="800" height="534" loading="lazy" decoding="async"
-                 alt="Two-story brick home with a shingle roof framed by leafy trees"></div>
+                 alt="Close-up of a gray asphalt shingle roof on a brick home"></div>
             <h3 class="mat-name" id="mat-shingle">Asphalt shingle</h3>
             <dl class="mat-rows">
               <div><dt>The basics</dt><dd>Architectural shingles are thicker, multi-layer shingles, and are generally expected to outlast 3&#8209;tab.</dd></div>
@@ -516,6 +516,8 @@
             <span class="sample-tag">Preview form</span>
           </div>
 
+          <p class="form-note">All fields are required unless marked optional.</p>
+
           <div class="field-grid">
             <div class="field">
               <label for="f-name">Name</label>
@@ -526,17 +528,17 @@
               <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
             </div>
             <div class="field">
-              <label for="f-email">Email</label>
+              <label for="f-email">Email <span class="optional">(optional)</span></label>
               <input id="f-email" name="email" type="email" autocomplete="email">
             </div>
             <div class="field">
-              <label for="f-address">Property address</label>
+              <label for="f-address">Property address <span class="optional">(optional)</span></label>
               <input id="f-address" name="address" type="text" autocomplete="street-address">
             </div>
           </div>
 
           <fieldset class="field choice">
-            <legend>Is the roof leaking now?</legend>
+            <legend>Is the roof leaking now? <span class="optional">(optional)</span></legend>
             <div class="segmented">
               <input type="radio" id="leak-yes" name="leaking" value="yes"><label for="leak-yes">Yes</label>
               <input type="radio" id="leak-no" name="leaking" value="no"><label for="leak-no">No</label>
@@ -549,7 +551,7 @@
               <input id="f-storm" name="storm_date" type="date">
             </div>
             <fieldset class="field choice">
-              <legend>Insurance claim filed?</legend>
+              <legend>Insurance claim filed? <span class="optional">(optional)</span></legend>
               <div class="segmented">
                 <input type="radio" id="claim-yes" name="claim" value="yes"><label for="claim-yes">Yes</label>
                 <input type="radio" id="claim-no" name="claim" value="no"><label for="claim-no">No</label>
@@ -559,7 +561,7 @@
           </div>
 
           <fieldset class="field choice">
-            <legend>Preferred inspection time</legend>
+            <legend>Preferred inspection time <span class="optional">(optional)</span></legend>
             <div class="segmented">
               <input type="radio" id="time-am" name="time" value="morning"><label for="time-am">Morning</label>
               <input type="radio" id="time-pm" name="time" value="afternoon"><label for="time-pm">Afternoon</label>
@@ -579,7 +581,7 @@
           <div class="form-actions">
             <button class="btn btn-primary btn-lg btn-block" type="button" id="form-submit">Schedule a free roof inspection</button>
             <p class="form-static">Preview only. Nothing is sent.</p>
-            <p class="form-status" id="form-status" aria-live="polite"></p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </div>
         </form>
       </div>

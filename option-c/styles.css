@@ -134,7 +134,7 @@ button { font: inherit; color: inherit; }
 
 .nav { grid-column: 1 / -1; order: 3; border-top: 1px solid var(--rule); margin-inline: calc(-1 * var(--gutter)); }
 .nav ul {
-  display: flex; flex-wrap: nowrap; gap: 0 1.1rem; overflow-x: auto; padding-inline: var(--gutter);
+  display: flex; flex-wrap: nowrap; gap: 0 1.1rem; overflow-x: auto; padding-inline: var(--gutter); padding-inline-end: max(var(--gutter), 15%);
   scrollbar-width: none; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
   mask-image: linear-gradient(to right, #000 85%, transparent);
 }
@@ -228,10 +228,11 @@ button { font: inherit; color: inherit; }
   cursor: pointer;
 }
 .storm-fig__toggle:hover { background: #fff; }
+.storm-fig__toggle:focus-visible { outline-offset: 0; box-shadow: 0 0 0 6px var(--paper); }
 .icon { width: 14px; height: 14px; fill: currentColor; }
 .icon--play { display: none; }
-.storm-fig__toggle[aria-pressed="true"] .icon--pause { display: none; }
-.storm-fig__toggle[aria-pressed="true"] .icon--play { display: block; }
+.storm-fig__toggle[data-paused="true"] .icon--pause { display: none; }
+.storm-fig__toggle[data-paused="true"] .icon--play { display: block; }
 
 @media (min-width: 600px) {
   .plate img { height: 180px; }
@@ -599,8 +600,9 @@ figcaption .mono { color: var(--clay); margin-right: .4em; }
 
 .hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
 
+.order__note { margin: 0 0 1rem; font-size: .875rem; color: var(--muted); }
 .order__static { font-size: .875rem; color: var(--muted); text-align: center; }
-.order__status:empty { display: none; }
+.order__status:empty { padding: 0; border: 0; }
 .order__status { font-weight: 600; color: var(--clay); text-align: center; padding: .6rem; border: 1px solid var(--clay); }
 
 @media (min-width: 640px) {
@@ -658,7 +660,7 @@ figcaption .mono { color: var(--clay); margin-right: .4em; }
 /* ---------- Very large screens ---------- */
 /* From 1920px up, scale the whole page with the viewport: 16px root at 1920 to 24px at 3200. */
 @media (min-width: 1920px) {
-  html { font-size: calc(16px + (100vw - 1920px) * .00625); }
+  html { font-size: calc(100% + (100vw - 1920px) * .00625); }
   :root { --maxw: 100rem; --gutter: 4rem; }
   .hero__title { font-size: 9.5rem; }
   .hero__grid, .claims__grid, .claims__law, .section-head--split, .specimens, .compare,
@@ -678,3 +680,6 @@ html body > footer.site-footer.site-footer { padding-bottom: max(env(safe-area-i
 @media print {
   .preview-bar, .storm-fig, .storm-dialog, .order { display: none; }
 }
+
+/* Focus ring that holds 3:1 on the dark slate and ink areas (WCAG 1.4.11) */
+.storm-strip, .closing__copy, .site-footer { --focus: #8ab4f8; }
