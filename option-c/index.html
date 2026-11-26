@@ -3,7 +3,7 @@
   PITCH NOTE (Option C, "Material showroom"): the homepage reads like a design-magazine spread,
   where shingle, metal and tile are shown as large labeled swatches and the homeowner compares them
   on a calm specimen sheet before calling. Look first at the specimen sheet (section 02). Hover,
-  tap or tab to a swatch to see the material installed on a roof. Then look at the hero "cover"
+  tap or tab to a swatch to look closer at the material. Then look at the hero "cover"
   with the inset storm figure.
 -->
 <html lang="en">
@@ -54,40 +54,45 @@
     <!-- 2. Hero: the "cover" -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero__grid">
-        <div class="hero__copy">
+        <div class="hero__head">
           <p class="kicker"><span>Residential roofing</span><span>Based in Plano, TX</span></p>
           <h1 id="hero-title" class="hero__title"><span class="l">Roofs,</span> <em class="l">examined</em> <span class="l">closely.</span></h1>
-          <p class="hero__dek">Residential roof replacement, storm damage repair and insurance claim documentation. Start with a free inspection, a written report and a clear look at your options.</p>
+        </div>
+
+        <div class="hero__body">
+          <p class="hero__dek">Roof replacement, storm damage repair and insurance claim documentation, starting with a free inspection and a written report.</p>
           <div class="hero__cta">
             <a class="btn btn--clay btn--lg" href="#inspection">Schedule a free roof inspection</a>
             <a class="link-arrow" href="#materials">Compare roof materials</a>
           </div>
-          <p class="hero__note">Call us when you&rsquo;re ready. We don&rsquo;t knock on doors after storms. <span class="tag">Sample</span></p>
           <!-- PLACEHOLDER: confirm "we don't knock on doors" policy -->
+          <p class="hero__note">Call us when you&rsquo;re ready. We don&rsquo;t knock on doors after storms. <span class="tag">Sample</span></p>
         </div>
 
-        <div class="hero__plates">
-          <figure class="plate plate--shingle">
-            <img src="../assets/img/aerial-suburban-roofs-01-800.webp"
-                 srcset="../assets/img/aerial-suburban-roofs-01-800.webp 800w, ../assets/img/aerial-suburban-roofs-01-1600.webp 1600w"
-                 sizes="(min-width: 1024px) 22vw, 50vw" width="800" height="450"
-                 alt="Aerial view of suburban rooftops, driveways and a backyard pool">
-            <figcaption><span>Pl. 1</span> Shingle roofs</figcaption>
-          </figure>
-          <figure class="plate plate--zinc">
-            <img src="../assets/img/metal-standing-seam-vents-02-800.webp"
-                 srcset="../assets/img/metal-standing-seam-vents-02-800.webp 800w, ../assets/img/metal-standing-seam-vents-02-1600.webp 1600w"
-                 sizes="(min-width: 1024px) 22vw, 50vw" width="800" height="534"
-                 alt="Gray standing-seam metal roof with vent pipes and a dormer">
-            <figcaption><span>Pl. 2</span> Zinc</figcaption>
-          </figure>
-          <figure class="plate plate--clay">
-            <img src="../assets/img/tile-clay-orange-blue-sky-02-800.webp"
-                 srcset="../assets/img/tile-clay-orange-blue-sky-02-800.webp 800w, ../assets/img/tile-clay-orange-blue-sky-02-1600.webp 1600w"
-                 sizes="(min-width: 1024px) 22vw, 50vw" width="800" height="534"
-                 alt="Orange clay roof tiles along a ridge under a clear blue sky">
-            <figcaption><span>Pl. 3</span> Clay</figcaption>
-          </figure>
+        <div class="hero__visual">
+          <div class="hero__plates">
+            <figure class="plate plate--shingle">
+              <img src="../assets/img/roofs-architectural-shingle-gables-01-800.webp"
+                   srcset="../assets/img/roofs-architectural-shingle-gables-01-800.webp 800w, ../assets/img/roofs-architectural-shingle-gables-01-1600.webp 1600w"
+                   sizes="(min-width: 1024px) 22vw, 33vw" width="800" height="534"
+                   alt="Intersecting rooflines covered in architectural asphalt shingles">
+              <figcaption><span>Pl. 1</span> Asphalt shingle</figcaption>
+            </figure>
+            <figure class="plate plate--metal">
+              <img src="../assets/img/metal-tile-profile-closeup-03-800.webp"
+                   srcset="../assets/img/metal-tile-profile-closeup-03-800.webp 800w, ../assets/img/metal-tile-profile-closeup-03-1600.webp 1600w"
+                   sizes="(min-width: 1024px) 22vw, 33vw" width="800" height="1203"
+                   alt="Rows of dark tile-profile metal roofing">
+              <figcaption><span>Pl. 2</span> Metal</figcaption>
+            </figure>
+            <figure class="plate plate--tile">
+              <img src="../assets/img/tile-concrete-dark-gray-03-800.webp"
+                   srcset="../assets/img/tile-concrete-dark-gray-03-800.webp 800w, ../assets/img/tile-concrete-dark-gray-03-1600.webp 1600w"
+                   sizes="(min-width: 1024px) 22vw, 33vw" width="800" height="600"
+                   alt="Dark gray roof tiles in sharp, raking light">
+              <figcaption><span>Pl. 3</span> Tile</figcaption>
+            </figure>
+          </div>
 
           <figure class="storm-fig">
             <div class="storm-fig__frame">
@@ -113,9 +118,9 @@
     <!-- 3. Storm damage strip (Sample, evergreen) -->
     <aside class="storm-strip" aria-label="Storm banner (Sample)">
       <div class="wrap storm-strip__inner">
-        <span class="tag tag--light">Sample</span>
         <p>Sample banner: After a hail or wind storm, book a free inspection before small damage turns into a leak.</p>
         <a href="#inspection">Book an inspection</a>
+        <span class="tag tag--light">Sample</span>
       </div>
     </aside>
 
@@ -136,10 +141,10 @@
               <li>We write a detailed repair estimate you can share with your insurer.</li>
             </ul>
             <figure class="claims__fig">
-              <img src="../assets/img/hail-in-hand-01-800.webp"
-                   srcset="../assets/img/hail-in-hand-01-800.webp 800w, ../assets/img/hail-in-hand-01-1280.webp 1280w"
-                   sizes="(min-width: 1024px) 30vw, 100vw" width="800" height="534" loading="lazy"
-                   alt="A handful of large hailstones held in an open palm">
+              <img src="../assets/img/hail-on-wood-deck-02-800.webp"
+                   srcset="../assets/img/hail-on-wood-deck-02-800.webp 800w, ../assets/img/hail-on-wood-deck-02-1600.webp 1600w"
+                   sizes="(min-width: 1024px) 36vw, 100vw" width="800" height="1067" loading="lazy"
+                   alt="Hailstones scattered across wet wooden boards after a storm">
               <figcaption><span class="mono">Fig. 5</span> Even small hail can knock granules off shingles and leave them weaker for the next storm (IBHS research, 2025).</figcaption>
             </figure>
           </div>
@@ -183,93 +188,69 @@
         <header class="section-head section-head--split">
           <p class="section-no"><span>02</span> Specimen sheet</p>
           <h2 id="materials-title" class="section-title">Asphalt shingle, metal and tile, <em>side by side.</em></h2>
-          <p class="section-dek">Three materials, each shown close up and installed. The notes compare them to each other, in general terms. Your inspection tells you what fits your house.</p>
+          <p class="section-dek">Three materials, shown close up. Table 1 compares them to each other in general terms. Your inspection tells you what fits your house.</p>
         </header>
 
         <div class="specimens">
-          <!-- Specimen A -->
           <article class="spec reveal" aria-labelledby="spec-a">
-            <figure class="swatch" data-swatch>
+            <figure class="swatch swatch--granules" data-swatch>
               <div class="swatch__stage">
-                <img class="swatch__close" src="../assets/img/shingle-asphalt-granules-macro-01-800.webp"
-                     srcset="../assets/img/shingle-asphalt-granules-macro-01-800.webp 800w, ../assets/img/shingle-asphalt-granules-macro-01-1600.webp 1600w"
-                     sizes="(min-width: 1024px) 30vw, 100vw" width="800" height="600" loading="lazy"
+                <img class="swatch__img" src="../assets/img/shingle-asphalt-granules-macro-01-1600.webp"
+                     srcset="../assets/img/shingle-asphalt-granules-macro-01-1600.webp 1600w, ../assets/img/shingle-asphalt-granules-macro-01-2400.webp 2400w"
+                     sizes="(min-width: 760px) 60vw, 200vw" width="1600" height="1200" loading="lazy"
                      alt="Close-up of asphalt shingle granules in dark and copper tones">
-                <img class="swatch__installed" src="../assets/img/roofs-architectural-shingle-gables-01-800.webp"
-                     srcset="../assets/img/roofs-architectural-shingle-gables-01-800.webp 800w, ../assets/img/roofs-architectural-shingle-gables-01-1600.webp 1600w"
-                     sizes="(min-width: 1024px) 30vw, 100vw" width="800" height="534" loading="lazy"
-                     alt="Intersecting rooflines covered in architectural asphalt shingles">
                 <span class="swatch__chip" aria-hidden="true" style="--chip:#3b3632"></span>
+                <span class="swatch__zoom mono" aria-hidden="true">&times;2</span>
               </div>
               <figcaption class="swatch__cap">
                 <span class="mono">Spec. A</span>
-                <button class="swatch__btn js-only" type="button" aria-pressed="false">Show it installed</button>
+                <button class="swatch__btn js-only" type="button" aria-pressed="false">Look closer</button>
               </figcaption>
             </figure>
             <h3 id="spec-a" class="spec__name">Asphalt shingle</h3>
-            <p class="spec__line">The familiar choice, with a hail-rated option.</p>
-            <ul class="spec__notes">
-              <li>Architectural shingles are thicker, multi-layer shingles, and are generally expected to outlast 3-tab.</li>
-              <li>Class 4 impact-resistant shingles are rated under the UL 2218 test. The Texas Department of Insurance tells homeowners replacing a roof to ask about them.</li>
-              <li>Some insurers give a discount for impact-resistant roofs, and each insurer sets its own. Ask your agent.</li>
-            </ul>
+            <p class="spec__line">The familiar choice, with an impact-rated option.</p>
           </article>
 
-          <!-- Specimen B -->
           <article class="spec reveal" aria-labelledby="spec-b">
-            <figure class="swatch" data-swatch>
+            <figure class="swatch swatch--metal" data-swatch>
               <div class="swatch__stage">
-                <img class="swatch__close" src="../assets/img/metal-tile-profile-closeup-03-800.webp"
-                     srcset="../assets/img/metal-tile-profile-closeup-03-800.webp 800w, ../assets/img/metal-tile-profile-closeup-03-1600.webp 1600w"
-                     sizes="(min-width: 1024px) 30vw, 100vw" width="800" height="1203" loading="lazy"
-                     alt="Rows of dark tile-profile metal roofing">
-                <img class="swatch__installed" src="../assets/img/metal-standing-seam-dormer-01-800.webp"
-                     srcset="../assets/img/metal-standing-seam-dormer-01-800.webp 800w, ../assets/img/metal-standing-seam-dormer-01-1600.webp 1600w"
-                     sizes="(min-width: 1024px) 30vw, 100vw" width="800" height="534" loading="lazy"
+                <img class="swatch__img" src="../assets/img/metal-standing-seam-dormer-01-800.webp"
+                     srcset="../assets/img/metal-standing-seam-dormer-01-800.webp 800w, ../assets/img/metal-standing-seam-dormer-01-1600.webp 1600w, ../assets/img/metal-standing-seam-dormer-01-2400.webp 2400w"
+                     sizes="(min-width: 760px) 40vw, 130vw" width="800" height="534" loading="lazy"
                      alt="Standing-seam metal roof around a white dormer window">
                 <span class="swatch__chip" aria-hidden="true" style="--chip:#8b9298"></span>
+                <span class="swatch__zoom mono" aria-hidden="true">&times;2</span>
               </div>
               <figcaption class="swatch__cap">
                 <span class="mono">Spec. B</span>
-                <button class="swatch__btn js-only" type="button" aria-pressed="false">Show it installed</button>
+                <button class="swatch__btn js-only" type="button" aria-pressed="false">Look closer</button>
               </figcaption>
             </figure>
             <h3 id="spec-b" class="spec__name">Metal</h3>
             <p class="spec__line">Tough, but not dent-free.</p>
-            <ul class="spec__notes">
-              <li>Metal roofs are tough, but hail can still dent them.</li>
-              <li>Some policies exclude cosmetic damage to metal roofs, so check yours before you choose.</li>
-            </ul>
           </article>
 
-          <!-- Specimen C -->
           <article class="spec reveal" aria-labelledby="spec-c">
-            <figure class="swatch" data-swatch>
+            <figure class="swatch swatch--clay" data-swatch>
               <div class="swatch__stage">
-                <img class="swatch__close" src="../assets/img/tile-clay-barrel-closeup-01-800.webp"
-                     srcset="../assets/img/tile-clay-barrel-closeup-01-800.webp 800w, ../assets/img/tile-clay-barrel-closeup-01-1600.webp 1600w"
-                     sizes="(min-width: 1024px) 30vw, 100vw" width="800" height="534" loading="lazy"
+                <img class="swatch__img" src="../assets/img/tile-clay-barrel-closeup-01-800.webp"
+                     srcset="../assets/img/tile-clay-barrel-closeup-01-800.webp 800w, ../assets/img/tile-clay-barrel-closeup-01-1600.webp 1600w, ../assets/img/tile-clay-barrel-closeup-01-2400.webp 2400w"
+                     sizes="(min-width: 760px) 40vw, 130vw" width="800" height="534" loading="lazy"
                      alt="Repeating rows of terracotta barrel roof tiles">
-                <img class="swatch__installed" src="../assets/img/tile-concrete-dark-gray-03-800.webp"
-                     srcset="../assets/img/tile-concrete-dark-gray-03-800.webp 800w, ../assets/img/tile-concrete-dark-gray-03-1600.webp 1600w"
-                     sizes="(min-width: 1024px) 30vw, 100vw" width="800" height="600" loading="lazy"
-                     alt="Dark gray roof tiles in sharp, raking light">
                 <span class="swatch__chip" aria-hidden="true" style="--chip:#b5562c"></span>
+                <span class="swatch__zoom mono" aria-hidden="true">&times;2</span>
               </div>
               <figcaption class="swatch__cap">
                 <span class="mono">Spec. C</span>
-                <button class="swatch__btn js-only" type="button" aria-pressed="false" data-on="Show clay tile" data-off="Show concrete tile">Show concrete tile</button>
+                <button class="swatch__btn js-only" type="button" aria-pressed="false">Look closer</button>
               </figcaption>
             </figure>
             <h3 id="spec-c" class="spec__name">Tile <span class="spec__alt">clay or concrete</span></h3>
             <p class="spec__line">The heaviest of the three.</p>
-            <ul class="spec__notes">
-              <li>Tile is heavy. The roof framing must be checked to make sure it can carry the weight before tile is chosen.</li>
-            </ul>
           </article>
         </div>
 
-        <!-- Relative comparison table -->
+        <!-- Relative comparison table: carries the facts for the three specimens -->
         <div class="compare reveal">
           <table class="compare__table">
             <caption>
@@ -288,7 +269,7 @@
                 <th scope="row">Weight</th>
                 <td data-label="Asphalt shingle"><span class="scale" data-level="1" aria-hidden="true"><i></i><i></i><i></i></span> Lighter than tile</td>
                 <td data-label="Metal"><span class="scale" data-level="1" aria-hidden="true"><i></i><i></i><i></i></span> Lighter than tile</td>
-                <td data-label="Tile"><span class="scale" data-level="3" aria-hidden="true"><i></i><i></i><i></i></span> <strong>Heaviest.</strong> Framing check first</td>
+                <td data-label="Tile"><span class="scale" data-level="3" aria-hidden="true"><i></i><i></i><i></i></span> <strong>Heaviest.</strong> The roof framing must be checked to make sure it can carry the weight before tile is chosen</td>
               </tr>
               <!-- PLACEHOLDER: relative cost line. No neutral cost source found; client to confirm. -->
               <tr>
@@ -299,26 +280,28 @@
               </tr>
               <tr>
                 <th scope="row">Hail</th>
-                <td data-label="Asphalt shingle">Ask about Class 4 impact-resistant shingles (UL 2218)</td>
-                <td data-label="Metal">Tough, but hail can still dent it</td>
+                <td data-label="Asphalt shingle">Class 4 impact-resistant shingles are rated under the UL 2218 test. The Texas Department of Insurance tells homeowners replacing a roof to ask about them</td>
+                <td data-label="Metal">Metal roofs are tough, but hail can still dent them</td>
                 <td data-label="Tile">Ask during your inspection</td>
               </tr>
               <tr>
                 <th scope="row">Insurance</th>
-                <td data-label="Asphalt shingle">Some insurers discount impact-resistant roofs. Ask your agent</td>
-                <td data-label="Metal">Some policies exclude cosmetic damage to metal. Check yours</td>
+                <td data-label="Asphalt shingle">Some insurers give a discount for impact-resistant roofs, and each insurer sets its own. Ask your agent</td>
+                <td data-label="Metal">Some policies exclude cosmetic damage to metal roofs, so check yours</td>
                 <td data-label="Tile">Ask your agent how your policy treats tile</td>
+              </tr>
+              <tr>
+                <th scope="row">Good to know</th>
+                <td data-label="Asphalt shingle">Architectural shingles are thicker, multi-layer shingles, and are generally expected to outlast 3-tab</td>
+                <td data-label="Metal">&mdash;</td>
+                <td data-label="Tile">Comes in clay or concrete</td>
               </tr>
             </tbody>
           </table>
 
           <aside class="margin-note" aria-labelledby="vent-title">
-            <img src="../assets/img/vent-turbine-attic-01-800.webp" width="800" height="800" loading="lazy"
-                 alt="Metal turbine roof vent beside a vent pipe">
-            <div>
-              <h3 id="vent-title" class="mono-head">Whatever you choose: ventilation</h3>
-              <p>Texas heat is hard on shingles. A well-vented attic helps them last. Good ventilation brings air in at the eaves and lets it out at the ridge.</p>
-            </div>
+            <h3 id="vent-title" class="mono-head">Whatever you choose: ventilation</h3>
+            <p>Texas heat is hard on shingles. A well-vented attic helps them last. Good ventilation brings air in at the eaves and lets it out at the ridge.</p>
           </aside>
         </div>
       </div>
@@ -363,18 +346,16 @@
           </dl>
         </div>
 
-        <!-- PLACEHOLDER: all trust signals below are Sample and must be confirmed -->
+        <!-- PLACEHOLDER: the Sample trust signals below must be confirmed -->
         <div class="fine reveal">
           <h3 class="fine__title">The fine print, in plain type</h3>
           <ul class="fine__list">
             <li>Insured. Certificate of insurance available on request <span class="tag">Sample</span></li>
             <li>Locally owned since 20XX <span class="tag">Sample</span></li>
             <li>Manufacturer-certified installer <span class="tag">Sample</span></li>
-            <li>Your written estimate is good for 30 days. Take your time and get other bids. <span class="tag">Sample</span></li>
             <li>Small deposit, balance due when the job is done <span class="tag">Sample terms</span></li>
             <li>Sign a contract at home and Texas law gives you three business days to cancel.</li>
             <li>Never sign anything with blank spaces.</li>
-            <li>Texas doesn&rsquo;t license roofers, so ask any roofer for proof of insurance, a local presence and references.</li>
           </ul>
         </div>
       </div>
@@ -398,10 +379,10 @@
             <figcaption><span class="mono">Before</span> Worn shingles</figcaption>
           </figure>
           <figure class="spread__item spread__item--after">
-            <img src="../assets/img/home-new-build-new-roof-03-800.webp"
-                 srcset="../assets/img/home-new-build-new-roof-03-800.webp 800w, ../assets/img/home-new-build-new-roof-03-1600.webp 1600w"
-                 sizes="(min-width: 1024px) 50vw, 100vw" width="800" height="530" loading="lazy"
-                 alt="Newly built single-story home with a fresh gray shingle roof and dormers">
+            <div class="crop"><img src="../assets/img/home-new-build-new-roof-03-1600.webp"
+                 srcset="../assets/img/home-new-build-new-roof-03-1600.webp 1600w, ../assets/img/home-new-build-new-roof-03-2400.webp 2400w"
+                 sizes="(min-width: 1024px) 80vw, 160vw" width="1600" height="1060" loading="lazy"
+                 alt="Newly built single-story home with a fresh gray shingle roof and dormers"></div>
             <figcaption><span class="mono">After</span> A fresh shingle roof</figcaption>
           </figure>
           <p class="spread__caption"><span class="tag">Sample</span> Sample placeholder images, not a real project. Your before-and-after photos go here.</p>
@@ -430,13 +411,7 @@
             <p class="section-no"><span>05</span> Questions</p>
             <h2 id="faq-title" class="section-title">Asked <em>often.</em></h2>
           </header>
-          <figure class="faq__fig">
-            <img src="../assets/img/hail-on-wood-deck-02-800.webp"
-                 srcset="../assets/img/hail-on-wood-deck-02-800.webp 800w, ../assets/img/hail-on-wood-deck-02-1600.webp 1600w"
-                 sizes="(min-width: 1024px) 28vw, 60vw" width="800" height="1067" loading="lazy"
-                 alt="Hailstones scattered across wet wooden boards after a storm">
-            <figcaption><span class="mono">Fig. 7</span> Hailstones after a storm. Stock photo.</figcaption>
-          </figure>
+          <p class="faq__aside">Not sure what you&rsquo;re looking at after a storm? Stay on the ground, take photos and call us. The inspection is free.</p>
         </div>
 
         <div class="faq__list">
@@ -464,7 +439,7 @@
           <details>
             <summary>Does Texas license roofers?</summary>
             <div class="faq__a">
-              <p>No. Texas does not issue a state roofing license. Texas doesn&rsquo;t license roofers, so ask any roofer for proof of insurance, a local presence and references.</p>
+              <p>No, Texas does not issue a state roofing license. Ask any roofer for proof of insurance, a local presence and references.</p>
             </div>
           </details>
           <details>
@@ -483,8 +458,16 @@
         <div class="closing__copy">
           <p class="section-no section-no--light"><span>06</span> Order an inspection</p>
           <h2 id="closing-title" class="closing__title">Schedule a free roof inspection.</h2>
-          <p class="closing__dek">Tell us about the roof. We&rsquo;ll call you back within one business day (Sample).</p>
           <!-- PLACEHOLDER: response time -->
+          <p class="closing__dek">Tell us about the roof. We&rsquo;ll call you back within one business day (Sample).</p>
+
+          <ol class="next">
+            <li><span class="mono">01</span> We call you back and set a time that suits you.</li>
+            <li><span class="mono">02</span> We inspect, photograph and document the roof, and you get a written report.</li>
+            <!-- PLACEHOLDER: estimate validity -->
+            <li><span class="mono">03</span> Your written estimate is good for 30 days. Take your time and get other bids. <span class="tag tag--light">Sample</span></li>
+          </ol>
+
           <dl class="closing__facts">
             <div><dt>Call</dt><dd><a href="tel:+19725550154">(972) 555-0154</a></dd></div>
             <!-- PLACEHOLDER: financing -->
@@ -537,14 +520,14 @@
             </div>
           </fieldset>
 
-          <div class="field">
-            <label for="f-time">Preferred inspection time</label>
-            <select id="f-time" name="preferred_time">
-              <option value="morning">Morning</option>
-              <option value="afternoon">Afternoon</option>
-              <option value="evening">Evening</option>
-            </select>
-          </div>
+          <fieldset class="choice">
+            <legend>Preferred inspection time</legend>
+            <div class="choice__opts">
+              <label><input type="radio" name="preferred_time" value="morning"> <span>Morning</span></label>
+              <label><input type="radio" name="preferred_time" value="afternoon"> <span>Afternoon</span></label>
+              <label><input type="radio" name="preferred_time" value="evening"> <span>Evening</span></label>
+            </div>
+          </fieldset>
 
           <!-- Honeypot: humans never see or fill this -->
           <div class="hp" aria-hidden="true">
@@ -567,7 +550,7 @@
   <footer class="site-footer">
     <div class="wrap footer__grid">
       <div>
-        <p class="footer__name">Blackland Gable Roofing &amp; Exteriors</p>
+        <p class="footer__name"><span class="wordmark__name">Blackland Gable</span><span class="wordmark__sub">Roofing &amp; Exteriors</span></p>
         <p class="footer__muted">Fictional company for a design preview</p>
       </div>
       <div>

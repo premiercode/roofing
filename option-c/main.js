@@ -93,17 +93,14 @@
     openBtn.hidden = true;
   }
 
-  /* ---- Swatches: toggle the installed view (hover handled in CSS) ---- */
+  /* ---- Swatches: "Look closer" toggle (hover is handled in CSS) ---- */
   document.querySelectorAll("[data-swatch]").forEach(function (swatch) {
     var btn = swatch.querySelector(".swatch__btn");
     if (!btn) return;
-    var on = btn.getAttribute("data-on") || "Show the close-up";
-    var off = btn.getAttribute("data-off") || btn.textContent;
     btn.addEventListener("click", function () {
       var pressed = btn.getAttribute("aria-pressed") === "true";
       btn.setAttribute("aria-pressed", pressed ? "false" : "true");
-      btn.textContent = pressed ? off : on;
-      swatch.classList.toggle("is-installed", !pressed);
+      swatch.classList.toggle("is-zoomed", !pressed);
     });
   });
 

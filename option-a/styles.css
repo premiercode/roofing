@@ -30,7 +30,7 @@
   /* Shelter */
   --amber: #f4a63a;
   --amber-hi: #ffc56b;
-  --ember: #9a3d0c;     /* accent text on cream: 6.4:1 */
+  --ember: #7a3208;     /* accent text: 8.2:1 on cream, 5.6:1 on the deepest apricot */
   --cream: #fbf1e2;
   --cream-2: #f8e6c8;
   --sand: #f5d6a6;
@@ -49,6 +49,7 @@
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --radius: 18px;
+  --pad: clamp(4rem, 7vw, 6rem);   /* one section rhythm */
 }
 
 /* ---------- reset ---------- */
@@ -335,9 +336,9 @@
   .hero {
     position: relative;
     isolation: isolate;
-    min-height: min(calc(100svh - var(--header-h)), 62.5rem);
+    min-height: min(calc(100svh - var(--header-h)), 1100px);
     display: grid;
-    align-items: end;
+    align-items: center;
     background: var(--night);
     overflow: hidden;
   }
@@ -364,7 +365,7 @@
     width: 100%;
     max-width: calc(var(--wide) + var(--gutter) * 2);
     margin-inline: auto;
-    padding: clamp(5.5rem, 12vh, 9rem) var(--gutter) clamp(6.5rem, 12vh, 8rem);
+    padding: clamp(3rem, 6vh, 4.5rem) var(--gutter) clamp(6.5rem, 13vh, 8rem);
     display: grid;
     gap: 2.5rem;
     align-items: end;
@@ -431,13 +432,19 @@
   }
   .proof-list strong { color: #fff; font-weight: 700; }
 
+  /* Video controls live in the Steady ground card on wide screens; when the card stacks below
+     the copy they move to the top-right of the hero so pause stays on the first screen. */
   .hero__video-controls {
-    position: absolute; top: 1.25rem; right: var(--gutter);
-    display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem;
-    z-index: 2;
+    display: flex; flex-wrap: wrap; gap: 0.5rem;
+    margin-top: 1.1rem; padding-top: 1.1rem;
+    border-top: 1px solid rgb(255 255 255 / 0.12);
   }
-  @media (min-width: 1700px) {
-    .hero__video-controls { right: max(var(--gutter), calc((100% - var(--wide)) / 2)); }
+  @media (max-width: 1099px) {
+    .hero__panel { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgb(11 18 25 / 0.88); }
+    .hero__video-controls {
+      position: absolute; top: 1.25rem; right: var(--gutter); z-index: 2;
+      margin: 0; padding: 0; border: 0; justify-content: flex-end;
+    }
   }
   .video-btn {
     display: inline-flex; align-items: center; gap: 0.55rem;
@@ -464,10 +471,6 @@
   .video-btn__play {
     width: 0; height: 0; border-style: solid; border-width: 5px 0 5px 8px;
     border-color: transparent transparent transparent var(--amber-hi);
-  }
-  @media (max-width: 560px) {
-    .hero__video-controls { top: 0.75rem; }
-    .video-btn { font-size: 0.8125rem; padding: 0 0.8rem; }
   }
 
   .hero__scroll {
@@ -505,7 +508,7 @@
   /* ---------- Claims: why it matters, then the plan (one section) ---------- */
   .claims {
     position: relative; isolation: isolate; overflow: hidden;
-    padding-block: clamp(5rem, 9vw, 8rem);
+    padding-block: var(--pad);
     background: linear-gradient(180deg, #0a0f2a 0%, var(--storm-900) 45%, var(--storm-800) 100%);
   }
   .claims__bg {
@@ -514,7 +517,12 @@
     -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 55%, transparent 100%);
     mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 55%, transparent 100%);
   }
-  .claims__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; opacity: 0.42; }
+  /* Mirrored so the bolt crosses the left, behind the big headline, not the lede and cards */
+  .claims__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; opacity: 0.4; transform: scaleX(-1); }
+  .claims__bg::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgb(10 15 42 / 0.15) 0%, rgb(10 15 42 / 0.35) 45%, rgb(10 15 42 / 0.82) 62%, rgb(10 15 42 / 0.88) 100%);
+  }
   .claims .section-lede { color: #dbe3ea; font-size: clamp(1.15rem, 1rem + 0.6vw, 1.5rem); }
 
   .fear { display: grid; gap: 2.5rem; align-items: center; }
@@ -571,6 +579,11 @@
   @media (min-width: 1000px) {
     .plan { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
     .plan__aside { position: sticky; top: calc(var(--header-h) + 3rem); align-self: start; }
+  }
+  .eyebrow {
+    font: 700 0.8125rem/1.3 var(--font-display); font-variation-settings: "wdth" 112;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--amber-hi);
+    margin-bottom: 0.9rem;
   }
   .plan__title {
     font-size: clamp(1.9rem, 1.3rem + 2.2vw, 3.25rem);
@@ -631,7 +644,7 @@
 
   /* ---------- Materials ---------- */
   .materials {
-    padding-block: clamp(5rem, 9vw, 8rem) clamp(4rem, 7vw, 6rem);
+    padding-block: var(--pad);
     background: linear-gradient(180deg, var(--storm-800) 0%, var(--storm-700) 45%, var(--dusk) 100%);
   }
   .roofs { display: grid; gap: 1.5rem; }
@@ -720,7 +733,7 @@
 
   /* ---------- Warranty ---------- */
   .warranty {
-    padding-block: clamp(1rem, 3vw, 2.5rem) clamp(5rem, 9vw, 8rem);
+    padding-block: clamp(1rem, 3vw, 2.5rem) var(--pad);
     background: linear-gradient(180deg, var(--cream) 0%, var(--cream-2) 100%);
   }
   .warranty__grid { display: grid; gap: 1.5rem; }
@@ -766,13 +779,13 @@
 
   /* ---------- Gallery ---------- */
   .gallery {
-    padding-block: clamp(4rem, 8vw, 7rem);
+    padding-block: var(--pad);
     background: linear-gradient(180deg, var(--cream-2) 0%, var(--sand) 100%);
   }
   .ba__pair { position: relative; display: grid; gap: 1rem; }
   @media (min-width: 900px) {
     .ba__pair { grid-template-columns: repeat(12, 1fr); align-items: center; gap: 0; }
-    .ba__frame--before { grid-column: 1 / 6; grid-row: 1; z-index: 2; transform: rotate(-2.5deg) translateY(2rem); }
+    .ba__frame--before { grid-column: 1 / 6; grid-row: 1; z-index: 2; transform: translateY(2.5rem); }
     .ba__frame--after { grid-column: 4 / 13; grid-row: 1; }
   }
   .ba__frame {
@@ -780,10 +793,11 @@
     border-radius: var(--radius);
     box-shadow: 0 30px 70px -30px rgb(80 40 10 / 0.6);
   }
-  .ba__frame--before { border: 8px solid #fffaf2; }
+  .ba__frame--before { box-shadow: 0 0 0 1px rgb(34 21 12 / 0.12), 0 30px 70px -25px rgb(60 30 8 / 0.7); }
   .ba__frame img { width: 100%; height: auto; object-fit: cover; }
   .ba__frame--before img { aspect-ratio: 4 / 3; filter: saturate(0.7) brightness(0.95); }
-  .ba__frame--after img { aspect-ratio: 16 / 10; }
+  /* Crop toward the roof and porch so the bare dirt lot doesn't dominate */
+  .ba__frame--after img { aspect-ratio: 24 / 10; object-position: 50% 30%; }
   .ba__label {
     position: absolute; left: 1rem; top: 1rem;
     padding: 0.45rem 0.9rem; border-radius: 999px;
@@ -817,7 +831,7 @@
 
   /* ---------- FAQ ---------- */
   .faq {
-    padding-block: clamp(4rem, 8vw, 7rem) clamp(5rem, 9vw, 8rem);
+    padding-block: var(--pad);
     background: linear-gradient(180deg, var(--sand) 0%, var(--sun) 100%);
   }
   .faq__grid { display: grid; gap: 2.5rem 5rem; }
@@ -825,9 +839,10 @@
     .faq__grid { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); align-items: start; }
     .faq__aside { position: sticky; top: calc(var(--header-h) + 2.5rem); }
   }
+  .faq .section-title { font-size: clamp(2rem, 1.3rem + 2.4vw, 3.25rem); }
   .faq__img {
-    display: none; margin-top: 2.5rem; width: 100%; max-width: 26.25rem;
-    aspect-ratio: 4 / 4.6; object-fit: cover;
+    display: none; margin-top: 2rem; width: 100%; max-width: 30rem; height: auto;
+    aspect-ratio: 16 / 10; object-fit: cover;
     border-radius: var(--radius);
     box-shadow: 0 30px 60px -30px rgb(80 40 10 / 0.6);
   }
@@ -899,6 +914,11 @@
     content: ""; position: absolute; left: 0; top: 0.45em; width: 0.9rem; height: 0.5rem;
     border-left: 2px solid var(--amber-hi); border-bottom: 2px solid var(--amber-hi);
     transform: rotate(-45deg);
+  }
+  .shelter__finance {
+    margin-top: 1.5rem; display: inline-block; padding: 0.55rem 1rem; border-radius: 999px;
+    background: rgb(28 14 12 / 0.45); border: 1px solid rgb(255 197 107 / 0.45);
+    color: #fff3e6; font-weight: 600;
   }
   .service-area { margin-top: 2.25rem; }
   .service-area__label { font: 700 0.75rem/1 var(--font-body); letter-spacing: 0.16em; text-transform: uppercase; color: var(--amber-hi); margin-bottom: 0.85rem; }
@@ -1032,6 +1052,10 @@
     .js .hero__quiet { animation-delay: 0.58s; }
     .js .hero__panel { animation-delay: 0.7s; }
 
+    /* The video controls sit inside the panel but are absolutely placed on narrow screens, so the
+       panel must never get a transform there (it would become their containing block). */
+    @media (max-width: 1099px) { .js .hero__panel { animation-name: fade-in; } }
+    @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
     @keyframes rise { from { transform: translateY(105%); } to { transform: none; } }
     @keyframes fade-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 
@@ -1049,7 +1073,7 @@
       @keyframes daylight { from { --dl: 0; } to { --dl: 1; } }
 
       /* Hero copy drifts up and dims as the storm scrolls away */
-      .hero__inner { animation: hero-out linear both; animation-timeline: view(); animation-range: exit 0% exit 80%; }
+      .hero__copy { animation: hero-out linear both; animation-timeline: view(); animation-range: exit 0% exit 80%; }
       @keyframes hero-out { to { opacity: 0.2; transform: translateY(-60px); } }
 
       /* 902: the numeral widens from condensed to expanded as it enters */
@@ -1090,6 +1114,7 @@ html body > .storm-dialog.storm-dialog { padding-bottom: 0; }
 @media (max-width: 560px) {
   /* Icon-only video controls that share the chapter row, so the hero CTAs clear the switcher */
   .hero__video-controls { top: 1.3rem; right: var(--gutter); gap: 0.4rem; }
+  .hero__inner { gap: 5rem; }
   .video-btn { width: 44px; height: 44px; padding: 0; justify-content: center; gap: 0; }
   .video-btn .video-btn__label {
     position: absolute; width: 1px; height: 1px; overflow: hidden;
@@ -1101,10 +1126,15 @@ html body > .storm-dialog.storm-dialog { padding-bottom: 0; }
 @media (max-width: 480px) {
   .wordmark__name { font-size: 1.02rem; font-variation-settings: "wdth" 108; white-space: nowrap; }
   .wordmark__trade { font-size: 0.625rem; letter-spacing: 0.2em; }
-  .hero__inner { gap: 3.5rem; }
   .hero .chapter { margin-bottom: 0.8rem; }
   .hero__title { font-size: 2.55rem; }
   .hero__lede { margin-top: 0.9rem; font-size: 1rem; line-height: 1.45; }
   .hero__ctas { margin-top: 1.15rem; gap: 0.55rem; }
   .hero__ctas .btn--lg { min-height: 50px; padding: 0.75rem 1.4rem; font-size: 1rem; }
+}
+
+/* Keep the two video controls on one row inside the Steady ground card */
+@media (min-width: 1100px) {
+  .hero__video-controls { flex-wrap: nowrap; gap: 0.4rem; }
+  .hero__video-controls .video-btn { padding: 0 0.8rem; font-size: 0.8125rem; gap: 0.45rem; white-space: nowrap; }
 }
