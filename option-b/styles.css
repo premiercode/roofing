@@ -347,7 +347,7 @@ main:focus { outline: none; }
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  padding-block: clamp(2.25rem, 1.5rem + 3vw, 4.5rem) clamp(2.5rem, 2rem + 2vw, 3.5rem);
+  padding-block: clamp(2rem, 1.5rem + 2vw, 3rem) clamp(2rem, 1.5rem + 1.5vw, 2.5rem);
   background: var(--paper);
   border-bottom: 1px solid var(--rule);
 }
@@ -435,7 +435,6 @@ main:focus { outline: none; }
 @media (min-width: 960px) {
   .hero-grid {
     grid-template-columns: repeat(12, minmax(0, 1fr));
-    min-height: min(60svh, 600px);
   }
   .hero-copy { grid-column: 1 / span 6; }
   .hero-photo { grid-column: 7 / span 6; }
@@ -456,7 +455,7 @@ main:focus { outline: none; }
 }
 .storm-text { font-size: 1rem; line-height: 1.55; max-width: 52ch; }
 .storm-text .sample-tag { margin-right: var(--s2); }
-.storm-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s6); margin-top: var(--s3); }
+.storm-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s6); margin-top: var(--s1); }
 .storm-link {
   display: inline-flex;
   align-items: center;
@@ -475,8 +474,9 @@ main:focus { outline: none; }
 .video-frame { position: relative; border-radius: var(--radius); overflow: hidden; background: #2a2f33; }
 .hero-video {
   width: 100%;
-  aspect-ratio: 21 / 7;
+  aspect-ratio: 16 / 5;
   object-fit: cover;
+  object-position: 50% 40%;
   background: #2a2f33;
 }
 .video-toggle {
@@ -505,7 +505,8 @@ main:focus { outline: none; }
 .video-toggle[hidden] { display: none; }
 .video-toggle:focus-visible { outline-color: var(--red); }
 @media (min-width: 900px) {
-  .storm-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s8); padding-block: var(--s5); }
+  .storm-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s8); padding-block: var(--s5); align-items: start; }
+  .storm-copy { padding-top: var(--s1); }
   .storm-copy { grid-column: 1 / span 5; }
   .storm-media { grid-column: 6 / span 7; }
 }
@@ -733,7 +734,10 @@ main:focus { outline: none; }
 .materials { display: grid; gap: var(--s8); }
 .mat-labels { display: none; }
 .mat { border-top: 2px solid var(--ink); padding-top: var(--s4); }
-.mat-img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
+.mat-media { overflow: hidden; border-radius: var(--radius); }
+.mat-img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+/* Crop the brick-home photo onto its shingle roof so it reads as a material, like the close-ups */
+.mat-img-roof { transform: scale(3.1); transform-origin: 83% 40%; }
 .mat-name {
   margin-top: var(--s4);
   font-size: var(--text-xl);
@@ -771,8 +775,16 @@ main:focus { outline: none; }
     display: grid;
     grid-row: 1 / span 7;
     grid-template-rows: subgrid;
-    border-top: 2px solid var(--ink);
     padding-top: var(--s4);
+  }
+  .mat-labels .mat-label-media {
+    align-self: end;
+    font-family: var(--font-head);
+    font-size: var(--text-xl);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-transform: none;
+    color: var(--ink);
   }
   .mat-labels > span {
     padding-block: var(--s4);
@@ -915,7 +927,8 @@ main:focus { outline: none; }
 .shot-img { overflow: hidden; border-radius: var(--radius); }
 .shot-img img { border-radius: 0; }
 /* Crop the stock "after" photo toward the roof and porch */
-.shot img.shot-after { transform: scale(1.4); transform-origin: 55% 52%; }
+.shot img { aspect-ratio: 3 / 2; }
+.shot img.shot-after { transform: scale(2); transform-origin: 55% 30%; }
 
 .reviews { margin-top: clamp(3rem, 2.5rem + 2vw, 4.5rem); }
 .reviews-caption {
@@ -1179,7 +1192,7 @@ fieldset.choice legend { padding: 0; }
   font-weight: 600;
   color: var(--ink);
 }
-.js .form-static { display: none; }
+.form-actions:has(.form-status:not(:empty)) .form-static { display: none; }
 
 @media (min-width: 640px) {
   .field-grid { grid-template-columns: 1fr 1fr; }
