@@ -99,7 +99,6 @@
             <a class="btn btn--sun btn--lg" href="#inspection">Schedule a free roof inspection</a>
             <a class="btn btn--ghost btn--lg" href="tel:+19725550154">Call (972) 555-0154</a>
           </div>
-          <p class="hero__quiet">Call us when you're ready. We don't knock on doors after storms. <span class="tag">Sample</span></p>
         </div>
 
         <aside class="hero__panel" aria-label="Why homeowners call us (sample credentials)">
@@ -110,6 +109,7 @@
             <li><strong>Locally owned</strong> since 20XX (Sample)</li>
             <li><strong>Manufacturer-certified installer</strong> (Sample)</li>
             <li><strong>10-year workmanship warranty</strong> (Sample terms)</li>
+            <li><strong>No door knocking.</strong> Call us when you're ready. We don't knock on doors after storms. (Sample)</li>
           </ul>
         </aside>
       </div>
@@ -121,7 +121,7 @@
         </button>
         <button class="video-btn video-btn--text" type="button" id="openStorm" aria-haspopup="dialog" hidden>
           <span class="video-btn__play" aria-hidden="true"></span>
-          Watch the storm loop
+          <span class="video-btn__label">Watch the storm loop</span>
         </button>
       </div>
 
@@ -137,17 +137,26 @@
       </div>
     </aside>
 
-    <!-- 4. Insurance claim process -->
+    <!-- 4. Insurance claim process (opens with why it matters: DFW hail facts) -->
     <section class="claims" id="claims" aria-labelledby="claims-title">
-      <div class="fear">
-        <picture class="fear__bg" aria-hidden="true">
-          <img src="../assets/img/storm-lightning-texas-night-05-1600.webp"
-               srcset="../assets/img/storm-lightning-texas-night-05-800.webp 800w, ../assets/img/storm-lightning-texas-night-05-1600.webp 1600w, ../assets/img/storm-lightning-texas-night-05-2400.webp 2400w"
-               sizes="100vw" width="1600" height="1235" alt="" loading="lazy" decoding="async">
-        </picture>
-        <div class="fear__inner wrap">
+      <picture class="claims__bg" aria-hidden="true">
+        <img src="../assets/img/storm-lightning-texas-night-05-1600.webp"
+             srcset="../assets/img/storm-lightning-texas-night-05-800.webp 800w, ../assets/img/storm-lightning-texas-night-05-1600.webp 1600w, ../assets/img/storm-lightning-texas-night-05-2400.webp 2400w"
+             sizes="100vw" width="1600" height="1235" alt="" decoding="async">
+      </picture>
+
+      <div class="wrap">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="chapter chapter--light"><span class="chapter__num">02</span> The plan</p>
+            <h2 class="section-title" id="claims-title">Hail will come again. Have a plan.</h2>
+          </div>
+          <p class="section-lede">You file your claim, and you speak for yourself with your insurer. We handle the roof.</p>
+        </header>
+
+        <div class="fear">
           <div class="fear__stat reveal">
-            <p class="fear__kicker">Why North Texas roofs take a beating</p>
+            <p class="fear__kicker">Why it matters in North Texas</p>
             <p class="fear__number" aria-hidden="true">902</p>
             <p class="fear__text">
               In 2025, Texas had more major hail events (hail 1 inch or larger) than any other state:
@@ -156,83 +165,78 @@
             <p class="source">Source: Triple-I, citing NOAA Storm Prediction Center.</p>
           </div>
           <ul class="fear__facts">
-            <li class="reveal">
+            <li class="fear__fact reveal">
               <span class="fear__fact-big">Spring</span>
               is peak severe-weather season in Dallas-Fort Worth, and large hail hits somewhere in the Metroplex nearly every year.
               <span class="source">Source: National Weather Service Fort Worth.</span>
             </li>
-            <li class="reveal">
+            <li class="fear__fact reveal">
               <span class="fear__fact-big">5.25&Prime;</span>
               hail fell on Wylie on April 11, 2016, a record for the National Weather Service Fort Worth area. About 80% of Wylie homes were affected.
               <span class="source">Source: National Weather Service Fort Worth.</span>
             </li>
-            <li class="reveal">
+            <li class="fear__fact fear__fact--photo reveal">
               <figure class="fear__photo">
                 <img src="../assets/img/hail-in-hand-01-800.webp"
                      srcset="../assets/img/hail-in-hand-01-800.webp 800w, ../assets/img/hail-in-hand-01-1280.webp 1280w"
-                     sizes="(min-width: 1100px) 26vw, (min-width: 700px) 45vw, 90vw"
-                     width="800" height="534" alt="A handful of large hailstones held in an open palm" loading="lazy" decoding="async">
+                     sizes="(min-width: 1000px) 30vw, (min-width: 700px) 92vw, 92vw"
+                     width="800" height="534" alt="A handful of large hailstones held in an open palm" decoding="async">
                 <figcaption>Even small hail can knock granules off shingles and leave them weaker for the next storm. <span class="source">Source: IBHS research, 2025.</span></figcaption>
               </figure>
             </li>
           </ul>
         </div>
-      </div>
 
-      <div class="plan">
-        <div class="plan__inner wrap">
-          <header class="section-head reveal">
-            <p class="chapter chapter--light"><span class="chapter__num">02</span> The plan</p>
-            <h2 class="section-title" id="claims-title">Your insurance claim, in five calm steps.</h2>
-            <p class="section-lede">You file your claim, and you speak for yourself with your insurer. We handle the roof.</p>
-          </header>
+        <div class="plan">
+          <div class="plan__aside">
+            <h3 class="plan__title reveal">Your insurance claim, in five calm steps.</h3>
+            <div class="straight-talk reveal">
+              <p class="straight-talk__label">Straight talk, because Texas law requires it and because it's right</p>
+              <ul>
+                <li><strong>You pay your insurance deductible. Texas law says we can't waive it, and we won't.</strong></li>
+                <li><strong>We're roofing contractors, not public adjusters.</strong></li>
+                <li>Questions about your policy? Call your agent or the Texas Department of Insurance at <a href="tel:+18002523439">800-252-3439</a>.</li>
+              </ul>
+            </div>
+          </div>
 
           <ol class="steps">
             <li class="step reveal">
               <span class="step__num" aria-hidden="true">1</span>
               <div>
-                <h3>Stay safe. Photograph from the ground.</h3>
+                <h4>Stay safe. Photograph from the ground.</h4>
                 <p>Don't climb on your roof. Take photos, cover any openings to prevent more damage, and keep your receipts.</p>
               </div>
             </li>
             <li class="step reveal">
               <span class="step__num" aria-hidden="true">2</span>
               <div>
-                <h3>Call your insurance company to start your claim.</h3>
+                <h4>Call your insurance company to start your claim.</h4>
                 <p>The claim is yours. You talk to your insurer directly, in your own words.</p>
               </div>
             </li>
             <li class="step reveal">
               <span class="step__num" aria-hidden="true">3</span>
               <div>
-                <h3>We inspect, photograph and document the damage.</h3>
+                <h4>We inspect, photograph and document the damage.</h4>
                 <p>A free inspection. We document storm damage with photos and a written report.</p>
               </div>
             </li>
             <li class="step reveal">
               <span class="step__num" aria-hidden="true">4</span>
               <div>
-                <h3>We meet your adjuster on site.</h3>
+                <h4>We meet your adjuster on site.</h4>
                 <p>We can meet your insurance company's adjuster at your home and show them the damage we found, with our photos and measurements. We write a detailed repair estimate you can share with your insurer.</p>
               </div>
             </li>
             <li class="step reveal">
               <span class="step__num" aria-hidden="true">5</span>
               <div>
-                <h3>You review your insurer's decision.</h3>
+                <h4>You review your insurer's decision.</h4>
                 <p>If you choose us, you get a written, itemized proposal before any work starts.</p>
               </div>
             </li>
           </ol>
-
-          <div class="straight-talk reveal">
-            <p class="straight-talk__label">Straight talk, because Texas law requires it and because it's right</p>
-            <ul>
-              <li><strong>You pay your insurance deductible. Texas law says we can't waive it, and we won't.</strong></li>
-              <li><strong>We're roofing contractors, not public adjusters.</strong></li>
-              <li>Questions about your policy? Call your agent or the Texas Department of Insurance at <a href="tel:+18002523439">800-252-3439</a>.</li>
-            </ul>
-          </div>
         </div>
       </div>
     </section>
@@ -316,34 +320,34 @@
       </div>
     </section>
 
-    <!-- Transition: the clouds break -->
-    <section class="break" aria-labelledby="break-title">
-      <picture class="break__bg" aria-hidden="true">
-        <img src="../assets/img/sky-storm-breaking-golden-01-1600.webp"
-             srcset="../assets/img/sky-storm-breaking-golden-01-800.webp 800w, ../assets/img/sky-storm-breaking-golden-01-1600.webp 1600w, ../assets/img/sky-storm-breaking-golden-01-2400.webp 2400w"
-             sizes="100vw" width="1600" height="1000" alt="" loading="lazy" decoding="async">
-      </picture>
-      <div class="break__inner wrap">
-        <h2 class="break__title reveal" id="break-title">Then the clouds break.</h2>
-        <p class="break__lede reveal">A good contractor never rushes you. Here's how we keep it calm. <span class="tag tag--amber">Sample terms</span></p>
-        <!-- PLACEHOLDER: confirm these business terms (no door knocking, 30-day estimate, deposit, invoice payment) -->
+    <!-- 6. The promise: calm terms + warranties explained (Sample terms) -->
+    <section class="promise" id="warranty" aria-labelledby="warranty-title">
+      <div class="break">
+        <picture class="break__bg" aria-hidden="true">
+          <img src="../assets/img/sky-storm-breaking-golden-01-1600.webp"
+               srcset="../assets/img/sky-storm-breaking-golden-01-800.webp 800w, ../assets/img/sky-storm-breaking-golden-01-1600.webp 1600w, ../assets/img/sky-storm-breaking-golden-01-2400.webp 2400w"
+               sizes="100vw" width="1600" height="1000" alt="" loading="lazy" decoding="async">
+        </picture>
+        <div class="break__inner wrap">
+          <p class="chapter chapter--light reveal"><span class="chapter__num">04</span> The promise</p>
+          <h2 class="break__title reveal" id="warranty-title">Then the clouds break.</h2>
+          <p class="break__lede reveal">A good contractor never rushes you, and puts the warranty in writing. Here's how we keep it calm. <span class="tag tag--amber">Sample terms</span></p>
+          <!-- PLACEHOLDER: confirm these business terms (no door knocking, 30-day estimate, deposit, invoice payment) -->
         <ul class="calm-list">
           <li class="reveal"><span class="calm-list__k">No pressure</span>Call us when you're ready. We don't knock on doors after storms. (Sample)</li>
           <li class="reveal"><span class="calm-list__k">30 days</span>Your written estimate is good for 30 days. Take your time and get other bids. (Sample)</li>
           <li class="reveal"><span class="calm-list__k">Small deposit</span>Small deposit, balance due when the job is done. (Sample terms)</li>
           <li class="reveal"><span class="calm-list__k">Invoice</span>You pay us against an invoice, never by signing over your insurance check. (Sample)</li>
         </ul>
+        </div>
       </div>
-    </section>
 
-    <!-- 6. Warranties explained -->
-    <section class="warranty" id="warranty" aria-labelledby="warranty-title">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="chapter"><span class="chapter__num">04</span> The promise</p>
-          <h2 class="section-title" id="warranty-title">Two warranties. Two different jobs.</h2>
-          <p class="section-lede">A good contractor shows you in writing what the warranty covers and what would void it. Here's the difference in one breath: the maker stands behind the product, and the roofer stands behind the installation.</p>
-        </header>
+      <div class="warranty">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <h3 class="section-title section-title--sub">Two warranties. Two different jobs.</h3>
+            <p class="section-lede">A good contractor shows you in writing what the warranty covers and what would void it. In one breath: the maker stands behind the product, and the roofer stands behind the installation.</p>
+          </header>
 
         <div class="warranty__grid">
           <article class="w-card reveal">
@@ -353,7 +357,7 @@
                  alt="Close-up of asphalt shingle granules in dark and copper tones" loading="lazy" decoding="async">
             <div class="w-card__body">
               <p class="w-card__k">Manufacturer warranty</p>
-              <h3>Covers the product.</h3>
+              <h4>Covers the product.</h4>
               <p>The shingle maker's warranty covers the roofing material itself.</p>
             </div>
           </article>
@@ -365,7 +369,7 @@
                  alt="Hands fastening metal roof panels with a ratchet" loading="lazy" decoding="async">
             <div class="w-card__body">
               <p class="w-card__k">Workmanship warranty</p>
-              <h3>Covers the installation.</h3>
+              <h4>Covers the installation.</h4>
               <p>Our workmanship warranty covers how the roof was put on.</p>
             </div>
           </article>
@@ -382,6 +386,7 @@
             <p class="terms__fine">Never sign anything with blank spaces. If you sign a contract at home, Texas law gives you three business days to cancel.</p>
           </div>
         </div>
+      </div>
       </div>
     </section>
 
