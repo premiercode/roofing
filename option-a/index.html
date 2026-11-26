@@ -1,0 +1,657 @@
+<!doctype html>
+<!--
+  PITCH NOTE — Option A: "Storm to shelter."
+  Concept: the page itself is the weather. It opens inside a churning storm time-lapse and the
+  palette warms, section by section, from storm blue-gray to sunrise amber as the homeowner moves
+  from fear ("what now?") to a calm, written plan.
+  Look at first: the hero (the live storm loop under the big headline), then scroll slowly and
+  watch the colour of the page and the thin "daylight" bar under the header turn from steel to amber.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Blackland Gable Roofing &amp; Exteriors | Storm damage repair and roof replacement in Plano, TX (design preview)</title>
+  <meta name="description" content="Design preview for a fictional Plano, TX roofing contractor: free roof inspections, storm damage documentation with photos and a written report, and roof replacement.">
+  <meta name="theme-color" content="#0b1219">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Hanken+Grotesk:ital,wght@0,400..700;1,400..500&display=swap">
+  <link rel="preload" as="image" href="../assets/video/storm-clouds-poster.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- 0. Design preview bar (static, not fixed) -->
+  <div class="preview-bar" role="note">
+    <p><strong>Design preview.</strong> Blackland Gable Roofing &amp; Exteriors is a fictional company. Contact details, reviews, warranty terms and credentials are samples.</p>
+  </div>
+
+  <!-- 1. Header -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="wordmark" href="#top" aria-label="Blackland Gable Roofing and Exteriors, back to top">
+        <span class="wordmark__name">Blackland Gable</span>
+        <span class="wordmark__trade">Roofing &amp; Exteriors</span>
+      </a>
+
+      <nav class="nav nav--desktop" aria-label="Primary">
+        <ul>
+          <li><a href="#claims">The claim</a></li>
+          <li><a href="#materials">Roof types</a></li>
+          <li><a href="#warranty">Warranties</a></li>
+          <li><a href="#gallery">Before &amp; after</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="header-phone" href="tel:+19725550154"><span class="visually-hidden">Call </span>(972) 555-0154</a>
+        <a class="btn btn--sun btn--header" href="#inspection">Schedule a free roof inspection</a>
+      </div>
+
+      <details class="menu">
+        <summary><span>Menu</span><span class="menu__bars" aria-hidden="true"></span></summary>
+        <nav class="nav nav--mobile" aria-label="Primary (mobile)">
+          <ul>
+            <li><a href="#claims">The claim</a></li>
+            <li><a href="#materials">Roof types</a></li>
+            <li><a href="#warranty">Warranties</a></li>
+            <li><a href="#gallery">Before &amp; after</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="tel:+19725550154">Call (972) 555-0154</a></li>
+          </ul>
+          <a class="btn btn--sun btn--block" href="#inspection">Schedule a free roof inspection</a>
+        </nav>
+      </details>
+    </div>
+    <div class="daylight" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="main">
+    <!-- 2. Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <video class="hero__video" muted loop playsinline preload="none"
+               poster="../assets/video/storm-clouds-poster.webp" width="1280" height="720">
+          <source src="../assets/video/storm-clouds-720.mp4" type="video/mp4">
+        </video>
+        <div class="hero__shade"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="chapter chapter--light"><span class="chapter__num">01</span> The storm</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="line"><span>The storm passed.</span></span>
+            <span class="line line--warm"><span>Now, a calm plan.</span></span>
+          </h1>
+          <p class="hero__lede">
+            Blackland Gable inspects storm-damaged roofs across Plano and nearby cities. We document
+            the damage with photos and a written report, and an honest inspection tells you which
+            marks are hail and which are ordinary wear.
+          </p>
+          <div class="hero__ctas">
+            <a class="btn btn--sun btn--lg" href="#inspection">Schedule a free roof inspection</a>
+            <a class="btn btn--ghost btn--lg" href="tel:+19725550154">Call (972) 555-0154</a>
+          </div>
+          <p class="hero__quiet">Call us when you're ready. We don't knock on doors after storms. <span class="tag">Sample</span></p>
+        </div>
+
+        <aside class="hero__panel" aria-label="Why homeowners call us (sample credentials)">
+          <!-- PLACEHOLDER: confirm every credential below (insurance, year founded, certification, warranty length) -->
+          <p class="hero__panel-title">Steady ground <span class="tag tag--light">Sample</span></p>
+          <ul class="proof-list">
+            <li><strong>Insured.</strong> Certificate of insurance available on request (Sample)</li>
+            <li><strong>Locally owned</strong> since 20XX (Sample)</li>
+            <li><strong>Manufacturer-certified installer</strong> (Sample)</li>
+            <li><strong>10-year workmanship warranty</strong> (Sample terms)</li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="hero__video-controls">
+        <button class="video-btn" type="button" id="heroToggle" hidden>
+          <span class="video-btn__icon" aria-hidden="true"></span>
+          <span class="video-btn__label">Pause storm loop</span>
+        </button>
+        <button class="video-btn video-btn--text" type="button" id="openStorm" aria-haspopup="dialog" hidden>
+          <span class="video-btn__play" aria-hidden="true"></span>
+          Watch the storm loop
+        </button>
+      </div>
+
+      <a class="hero__scroll" href="#storm-strip"><span>Scroll toward the light</span></a>
+    </section>
+
+    <!-- 3. Storm damage strip (Sample, evergreen) -->
+    <aside class="storm-strip" id="storm-strip" aria-label="Sample storm banner">
+      <div class="storm-strip__inner">
+        <span class="tag tag--amber">Sample</span>
+        <p><span class="visually-hidden">Sample banner: </span>After a hail or wind storm, book a free inspection before small damage turns into a leak.</p>
+        <a class="storm-strip__link" href="#inspection">Book an inspection <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </aside>
+
+    <!-- 4. Insurance claim process -->
+    <section class="claims" id="claims" aria-labelledby="claims-title">
+      <div class="fear">
+        <picture class="fear__bg" aria-hidden="true">
+          <img src="../assets/img/storm-lightning-texas-night-05-1600.webp"
+               srcset="../assets/img/storm-lightning-texas-night-05-800.webp 800w, ../assets/img/storm-lightning-texas-night-05-1600.webp 1600w, ../assets/img/storm-lightning-texas-night-05-2400.webp 2400w"
+               sizes="100vw" width="1600" height="1235" alt="" loading="lazy" decoding="async">
+        </picture>
+        <div class="fear__inner wrap">
+          <div class="fear__stat reveal">
+            <p class="fear__kicker">Why North Texas roofs take a beating</p>
+            <p class="fear__number" aria-hidden="true">902</p>
+            <p class="fear__text">
+              In 2025, Texas had more major hail events (hail 1 inch or larger) than any other state:
+              <strong>902</strong>, against 375 in Kansas, the next state.
+            </p>
+            <p class="source">Source: Triple-I, citing NOAA Storm Prediction Center.</p>
+          </div>
+          <ul class="fear__facts">
+            <li class="reveal">
+              <span class="fear__fact-big">Spring</span>
+              is peak severe-weather season in Dallas-Fort Worth, and large hail hits somewhere in the Metroplex nearly every year.
+              <span class="source">Source: National Weather Service Fort Worth.</span>
+            </li>
+            <li class="reveal">
+              <span class="fear__fact-big">5.25&Prime;</span>
+              hail fell on Wylie on April 11, 2016, a record for the National Weather Service Fort Worth area. About 80% of Wylie homes were affected.
+              <span class="source">Source: National Weather Service Fort Worth.</span>
+            </li>
+            <li class="reveal">
+              <figure class="fear__photo">
+                <img src="../assets/img/hail-in-hand-01-800.webp"
+                     srcset="../assets/img/hail-in-hand-01-800.webp 800w, ../assets/img/hail-in-hand-01-1280.webp 1280w"
+                     sizes="(min-width: 1100px) 26vw, (min-width: 700px) 45vw, 90vw"
+                     width="800" height="534" alt="A handful of large hailstones held in an open palm" loading="lazy" decoding="async">
+                <figcaption>Even small hail can knock granules off shingles and leave them weaker for the next storm. <span class="source">Source: IBHS research, 2025.</span></figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="plan">
+        <div class="plan__inner wrap">
+          <header class="section-head reveal">
+            <p class="chapter chapter--light"><span class="chapter__num">02</span> The plan</p>
+            <h2 class="section-title" id="claims-title">Your insurance claim, in five calm steps.</h2>
+            <p class="section-lede">You file your claim, and you speak for yourself with your insurer. We handle the roof.</p>
+          </header>
+
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">1</span>
+              <div>
+                <h3>Stay safe. Photograph from the ground.</h3>
+                <p>Don't climb on your roof. Take photos, cover any openings to prevent more damage, and keep your receipts.</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">2</span>
+              <div>
+                <h3>Call your insurance company to start your claim.</h3>
+                <p>The claim is yours. You talk to your insurer directly, in your own words.</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">3</span>
+              <div>
+                <h3>We inspect, photograph and document the damage.</h3>
+                <p>A free inspection. We document storm damage with photos and a written report.</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">4</span>
+              <div>
+                <h3>We meet your adjuster on site.</h3>
+                <p>We can meet your insurance company's adjuster at your home and show them the damage we found, with our photos and measurements. We write a detailed repair estimate you can share with your insurer.</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">5</span>
+              <div>
+                <h3>You review your insurer's decision.</h3>
+                <p>If you choose us, you get a written, itemized proposal before any work starts.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="straight-talk reveal">
+            <p class="straight-talk__label">Straight talk, because Texas law requires it and because it's right</p>
+            <ul>
+              <li><strong>You pay your insurance deductible. Texas law says we can't waive it, and we won't.</strong></li>
+              <li><strong>We're roofing contractors, not public adjusters.</strong></li>
+              <li>Questions about your policy? Call your agent or the Texas Department of Insurance at <a href="tel:+18002523439">800-252-3439</a>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Roof materials compared -->
+    <section class="materials" id="materials" aria-labelledby="materials-title">
+      <div class="wrap">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="chapter chapter--light"><span class="chapter__num">03</span> The roof</p>
+            <h2 class="section-title" id="materials-title">Three roofs. Honest trade-offs.</h2>
+          </div>
+          <p class="section-lede">No roof shrugs off every storm. Here's how the three common choices compare, in plain, relative terms. General guidance, not a quote.</p>
+        </header>
+
+        <div class="roofs">
+          <article class="roof reveal">
+            <div class="roof__img">
+              <img src="../assets/img/roofs-architectural-shingle-gables-01-800.webp"
+                   srcset="../assets/img/roofs-architectural-shingle-gables-01-800.webp 800w, ../assets/img/roofs-architectural-shingle-gables-01-1600.webp 1600w"
+                   sizes="(min-width: 1000px) 31vw, 92vw" width="800" height="534"
+                   alt="Intersecting rooflines covered in architectural asphalt shingles" loading="lazy" decoding="async">
+            </div>
+            <div class="roof__body">
+              <h3 class="roof__name">Asphalt shingle</h3>
+              <p class="roof__summary">The familiar choice. Architectural shingles are thicker, multi-layer shingles, and are generally expected to outlast 3-tab.</p>
+              <dl class="roof__facts">
+                <div><dt>Hail</dt><dd>Ask about Class 4 impact-resistant shingles, rated under the UL 2218 test. The Texas Department of Insurance tells homeowners replacing a roof to ask about them.</dd></div>
+                <div><dt>Weight</dt><dd>Lighter than tile.</dd></div>
+                <div><dt>Insurance</dt><dd>Some insurers give a discount for impact-resistant roofs, and each insurer sets its own. Ask your agent.</dd></div>
+                <!-- PLACEHOLDER: relative cost line, no neutral cost source found -->
+                <div><dt>Cost</dt><dd>Usually the lower-cost option of the three. <span class="tag tag--light">Sample guidance</span></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="roof reveal">
+            <div class="roof__img">
+              <img src="../assets/img/metal-standing-seam-dormer-01-800.webp"
+                   srcset="../assets/img/metal-standing-seam-dormer-01-800.webp 800w, ../assets/img/metal-standing-seam-dormer-01-1600.webp 1600w"
+                   sizes="(min-width: 1000px) 31vw, 92vw" width="800" height="534"
+                   alt="Standing-seam metal roof around a white dormer window" loading="lazy" decoding="async">
+            </div>
+            <div class="roof__body">
+              <h3 class="roof__name">Metal</h3>
+              <p class="roof__summary">Clean lines and a tough skin. Tough is not the same as untouchable.</p>
+              <dl class="roof__facts">
+                <div><dt>Hail</dt><dd>Metal roofs are tough, but hail can still dent them.</dd></div>
+                <div><dt>Weight</dt><dd>Lighter than tile.</dd></div>
+                <div><dt>Insurance</dt><dd>Some policies exclude cosmetic damage to metal roofs, so check yours.</dd></div>
+                <!-- PLACEHOLDER: relative cost line, no neutral cost source found -->
+                <div><dt>Cost</dt><dd>Usually costs more than asphalt shingle. <span class="tag tag--light">Sample guidance</span></dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="roof reveal">
+            <div class="roof__img">
+              <img src="../assets/img/tile-clay-barrel-closeup-01-800.webp"
+                   srcset="../assets/img/tile-clay-barrel-closeup-01-800.webp 800w, ../assets/img/tile-clay-barrel-closeup-01-1600.webp 1600w"
+                   sizes="(min-width: 1000px) 31vw, 92vw" width="800" height="534"
+                   alt="Repeating rows of terracotta barrel roof tiles" loading="lazy" decoding="async">
+            </div>
+            <div class="roof__body">
+              <h3 class="roof__name">Tile <span class="roof__sub">concrete or clay</span></h3>
+              <p class="roof__summary">Handsome and substantial, and the heaviest of the three.</p>
+              <dl class="roof__facts">
+                <div><dt>Weight</dt><dd>Tile is heavy. The roof framing must be checked to make sure it can carry the weight before tile is chosen.</dd></div>
+                <div><dt>Before you choose</dt><dd>Ask for a framing check before you commit, so the decision rests on your house, not on a brochure.</dd></div>
+                <!-- PLACEHOLDER: relative cost line, no neutral cost source found -->
+                <div><dt>Cost</dt><dd>Usually costs more than asphalt shingle. <span class="tag tag--light">Sample guidance</span></dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <p class="vent-note reveal">
+          <strong>Whatever you choose:</strong> Texas heat is hard on shingles, and a well-vented attic helps them last.
+          Good ventilation brings air in at the eaves and lets it out at the ridge.
+        </p>
+      </div>
+    </section>
+
+    <!-- Transition: the clouds break -->
+    <section class="break" aria-labelledby="break-title">
+      <picture class="break__bg" aria-hidden="true">
+        <img src="../assets/img/sky-storm-breaking-golden-01-1600.webp"
+             srcset="../assets/img/sky-storm-breaking-golden-01-800.webp 800w, ../assets/img/sky-storm-breaking-golden-01-1600.webp 1600w, ../assets/img/sky-storm-breaking-golden-01-2400.webp 2400w"
+             sizes="100vw" width="1600" height="1000" alt="" loading="lazy" decoding="async">
+      </picture>
+      <div class="break__inner wrap">
+        <h2 class="break__title reveal" id="break-title">Then the clouds break.</h2>
+        <p class="break__lede reveal">A good contractor never rushes you. Here's how we keep it calm. <span class="tag tag--amber">Sample terms</span></p>
+        <!-- PLACEHOLDER: confirm these business terms (no door knocking, 30-day estimate, deposit, invoice payment) -->
+        <ul class="calm-list">
+          <li class="reveal"><span class="calm-list__k">No pressure</span>Call us when you're ready. We don't knock on doors after storms. (Sample)</li>
+          <li class="reveal"><span class="calm-list__k">30 days</span>Your written estimate is good for 30 days. Take your time and get other bids. (Sample)</li>
+          <li class="reveal"><span class="calm-list__k">Small deposit</span>Small deposit, balance due when the job is done. (Sample terms)</li>
+          <li class="reveal"><span class="calm-list__k">Invoice</span>You pay us against an invoice, never by signing over your insurance check. (Sample)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Warranties explained -->
+    <section class="warranty" id="warranty" aria-labelledby="warranty-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="chapter"><span class="chapter__num">04</span> The promise</p>
+          <h2 class="section-title" id="warranty-title">Two warranties. Two different jobs.</h2>
+          <p class="section-lede">A good contractor shows you in writing what the warranty covers and what would void it. Here's the difference in one breath: the maker stands behind the product, and the roofer stands behind the installation.</p>
+        </header>
+
+        <div class="warranty__grid">
+          <article class="w-card reveal">
+            <img class="w-card__img" src="../assets/img/shingle-asphalt-granules-macro-01-800.webp"
+                 srcset="../assets/img/shingle-asphalt-granules-macro-01-800.webp 800w, ../assets/img/shingle-asphalt-granules-macro-01-1600.webp 1600w"
+                 sizes="(min-width: 900px) 40vw, 92vw" width="800" height="600"
+                 alt="Close-up of asphalt shingle granules in dark and copper tones" loading="lazy" decoding="async">
+            <div class="w-card__body">
+              <p class="w-card__k">Manufacturer warranty</p>
+              <h3>Covers the product.</h3>
+              <p>The shingle maker's warranty covers the roofing material itself.</p>
+            </div>
+          </article>
+
+          <article class="w-card reveal">
+            <img class="w-card__img" src="../assets/img/roofer-hands-metal-fastening-01-800.webp"
+                 srcset="../assets/img/roofer-hands-metal-fastening-01-800.webp 800w, ../assets/img/roofer-hands-metal-fastening-01-1600.webp 1600w"
+                 sizes="(min-width: 900px) 40vw, 92vw" width="800" height="534"
+                 alt="Hands fastening metal roof panels with a ratchet" loading="lazy" decoding="async">
+            <div class="w-card__body">
+              <p class="w-card__k">Workmanship warranty</p>
+              <h3>Covers the installation.</h3>
+              <p>Our workmanship warranty covers how the roof was put on.</p>
+            </div>
+          </article>
+
+          <!-- PLACEHOLDER: workmanship warranty terms (length, transferability, what voids it) -->
+          <div class="terms reveal">
+            <p class="terms__label"><span class="tag tag--ember">Sample terms</span> Our workmanship warranty</p>
+            <p class="terms__big">10<span>-year</span></p>
+            <p class="terms__caption">workmanship warranty (Sample terms)</p>
+            <dl>
+              <div><dt>Transferable to a new owner?</dt><dd>Yes, with written notice (Sample terms)</dd></div>
+              <div><dt>What voids it</dt><dd>Repairs or changes by another contractor, or damage from a later storm (Sample terms)</dd></div>
+            </dl>
+            <p class="terms__fine">Never sign anything with blank spaces. If you sign a contract at home, Texas law gives you three business days to cancel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Before-and-after gallery (Sample) -->
+    <!-- PLACEHOLDER: replace with the client's own before-and-after project photos -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="chapter"><span class="chapter__num">05</span> The proof</p>
+            <h2 class="section-title" id="gallery-title">Before and after. <span class="tag tag--ember tag--title">Sample</span></h2>
+          </div>
+          <p class="section-lede">Your real project photos turn this section into the most persuasive part of the page.</p>
+        </header>
+
+        <figure class="ba reveal">
+          <div class="ba__pair">
+            <div class="ba__frame ba__frame--before">
+              <img src="../assets/img/shingle-asphalt-worn-moss-02-800.webp"
+                   srcset="../assets/img/shingle-asphalt-worn-moss-02-800.webp 800w, ../assets/img/shingle-asphalt-worn-moss-02-1280.webp 1280w"
+                   sizes="(min-width: 900px) 42vw, 92vw" width="800" height="600"
+                   alt="Worn asphalt shingles with moss growth and a lifted gap" loading="lazy" decoding="async">
+              <span class="ba__label">Before</span>
+            </div>
+            <div class="ba__frame ba__frame--after">
+              <img src="../assets/img/home-new-build-new-roof-03-1600.webp"
+                   srcset="../assets/img/home-new-build-new-roof-03-800.webp 800w, ../assets/img/home-new-build-new-roof-03-1600.webp 1600w, ../assets/img/home-new-build-new-roof-03-2400.webp 2400w"
+                   sizes="(min-width: 900px) 55vw, 92vw" width="1600" height="1060"
+                   alt="Newly built single-story home with a fresh gray shingle roof and dormers" loading="lazy" decoding="async">
+              <span class="ba__label ba__label--after">After</span>
+            </div>
+          </div>
+          <figcaption class="ba__caption"><span class="tag tag--ember">Sample</span> Sample placeholder images, not a real project. Your before-and-after photos go here.</figcaption>
+        </figure>
+
+        <!-- PLACEHOLDER: sample reviews, replace with real reviews collected under FTC rules -->
+        <div class="reviews">
+          <p class="reviews__caption">Sample reviews: placeholder text for this design demo.</p>
+          <div class="reviews__grid">
+            <blockquote class="review reveal">
+              <span class="tag tag--ember">Sample</span>
+              <p>&ldquo;They sent photos of every damaged spot before quoting.&rdquo;</p>
+              <p class="review__by">Homeowner, Plano (Sample)</p>
+            </blockquote>
+            <blockquote class="review reveal">
+              <span class="tag tag--ember">Sample</span>
+              <p>&ldquo;They showed us which marks were hail and which were just wear, then gave us a written proposal and time to think.&rdquo;</p>
+              <p class="review__by">Homeowner, Allen (Sample)</p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /PLACEHOLDER gallery -->
+
+    <!-- 8. FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <div class="faq__aside reveal">
+          <p class="chapter"><span class="chapter__num">06</span> Questions</p>
+          <h2 class="section-title" id="faq-title">Calm answers to storm questions.</h2>
+          <img class="faq__img" src="../assets/img/hail-on-wood-deck-02-800.webp"
+               srcset="../assets/img/hail-on-wood-deck-02-800.webp 800w, ../assets/img/hail-on-wood-deck-02-1600.webp 1600w"
+               sizes="(min-width: 960px) 30vw, 0px" width="800" height="1067"
+               alt="Hailstones scattered across wet wooden boards after a storm" loading="lazy" decoding="async">
+        </div>
+
+        <div class="faq__list">
+          <details class="qa reveal" open>
+            <summary><span>How do I know if I have hail damage?</span></summary>
+            <div class="qa__body">
+              <p>Look from the ground. Don't climb on your roof; let a roofer go up.</p>
+              <ul>
+                <li>Hail can leave soft, bruised spots, cracks and bare patches where granules came off.</li>
+                <li>Dented gutters, downspouts, roof vents or A/C units are a sign that hail hit your home.</li>
+                <li>Hail damage tends to fall in a random pattern. Some wear, like worn shingle edges, is not hail, and an honest inspection tells you which is which.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="qa reveal">
+            <summary><span>What should I do right after a storm?</span></summary>
+            <div class="qa__body">
+              <p>Stay off the roof. Take photos, cover any openings to prevent more damage, and keep your receipts.</p>
+            </div>
+          </details>
+          <details class="qa reveal">
+            <summary><span>The hail was small. Can it still hurt my roof?</span></summary>
+            <div class="qa__body">
+              <p>Yes. Even small hail can knock granules off shingles and leave them weaker for the next storm, according to IBHS research from 2025.</p>
+            </div>
+          </details>
+          <details class="qa reveal">
+            <summary><span>Do I need a roof inspection to sell my home in Texas?</span></summary>
+            <div class="qa__body">
+              <p>No state rule requires a roof certification to sell a home in Texas. But a standard Texas home inspection doesn't have to estimate how many years a roof has left. A roofer's inspection can.</p>
+            </div>
+          </details>
+          <details class="qa reveal">
+            <summary><span>Does Texas issue roofing licenses?</span></summary>
+            <div class="qa__body">
+              <p>Texas doesn't license roofers, so ask any roofer for proof of insurance, a local presence and references. Ask for proof of liability and workers' comp insurance, too.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Closing CTA + preview form -->
+    <section class="shelter" id="inspection" aria-labelledby="shelter-title">
+      <picture class="shelter__bg" aria-hidden="true">
+        <img src="../assets/img/sky-sunset-texas-field-02-1600.webp"
+             srcset="../assets/img/sky-sunset-texas-field-02-800.webp 800w, ../assets/img/sky-sunset-texas-field-02-1600.webp 1600w, ../assets/img/sky-sunset-texas-field-02-2400.webp 2400w"
+             sizes="100vw" width="1600" height="1067" alt="" loading="lazy" decoding="async">
+      </picture>
+
+      <div class="shelter__inner wrap">
+        <div class="shelter__copy reveal">
+          <p class="chapter chapter--light"><span class="chapter__num">07</span> Shelter</p>
+          <h2 class="shelter__title" id="shelter-title">Shelter starts with a free roof inspection.</h2>
+          <p class="shelter__lede">Tell us about your roof. We'll call you back within one business day. <span class="tag tag--light">Sample</span></p>
+          <!-- PLACEHOLDER: response time and financing wording -->
+          <ul class="shelter__points">
+            <li>Financing available, subject to credit approval (Sample)</li>
+            <li>Written estimate good for 30 days (Sample)</li>
+            <li>Insured. Certificate of insurance available on request (Sample)</li>
+          </ul>
+          <div class="service-area">
+            <p class="service-area__label">Service area</p>
+            <ul>
+              <li>Plano</li><li>Richardson</li><li>Allen</li><li>Murphy</li><li>Wylie</li><li>Garland</li><li>Sachse</li>
+            </ul>
+          </div>
+          <p class="shelter__phone">Rather talk? <a href="tel:+19725550154">(972) 555-0154</a></p>
+        </div>
+
+        <form class="form reveal" id="inspectionForm" novalidate aria-labelledby="form-title">
+          <h3 class="form__title" id="form-title">Schedule a free roof inspection</h3>
+          <p class="form__note">Preview form. Fields marked optional can be left blank.</p>
+
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-address">Property address</label>
+            <input id="f-address" name="address" type="text" autocomplete="street-address" required>
+          </div>
+
+          <div class="field-row">
+            <fieldset class="choice">
+              <legend>Is the roof leaking now?</legend>
+              <div class="seg seg--2">
+                <input type="radio" id="leak-yes" name="leaking" value="yes"><label for="leak-yes">Yes</label>
+                <input type="radio" id="leak-no" name="leaking" value="no"><label for="leak-no">No</label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="f-storm">Storm date, if known <span class="opt">(optional)</span></label>
+              <input id="f-storm" name="storm_date" type="date">
+            </div>
+          </div>
+
+          <fieldset class="choice">
+            <legend>Insurance claim filed?</legend>
+            <div class="seg seg--3">
+              <input type="radio" id="claim-yes" name="claim_filed" value="yes"><label for="claim-yes">Yes</label>
+              <input type="radio" id="claim-no" name="claim_filed" value="no"><label for="claim-no">No</label>
+              <input type="radio" id="claim-unsure" name="claim_filed" value="not-sure"><label for="claim-unsure">Not sure</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="choice">
+            <legend>Preferred inspection time</legend>
+            <div class="seg seg--3">
+              <input type="radio" id="time-am" name="preferred_time" value="morning"><label for="time-am">Morning</label>
+              <input type="radio" id="time-pm" name="preferred_time" value="afternoon"><label for="time-pm">Afternoon</label>
+              <input type="radio" id="time-eve" name="preferred_time" value="evening"><label for="time-eve">Evening</label>
+            </div>
+          </fieldset>
+
+          <!-- Honeypot: humans never see or fill this -->
+          <div class="hp" aria-hidden="true">
+            <label for="f-company-website">Company website</label>
+            <input id="f-company-website" name="company_website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <!-- PLACEHOLDER: reCAPTCHA v3 script and token field go here at launch -->
+          <input type="hidden" name="g-recaptcha-response" id="g-recaptcha-response" value="">
+
+          <button class="btn btn--sun btn--lg btn--block" type="button" id="formSubmit">Schedule a free roof inspection</button>
+          <p class="form__static">Preview only. Nothing is sent.</p>
+          <p class="form__status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="wordmark wordmark--footer"><span class="wordmark__name">Blackland Gable</span><span class="wordmark__trade">Roofing &amp; Exteriors</span></p>
+        <p class="site-footer__fict">Fictional company for a design preview.</p>
+      </div>
+      <div>
+        <p class="site-footer__h">Contact</p>
+        <p><a href="tel:+19725550154">(972) 555-0154</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+        <p>Based in Plano, TX. Service area only.</p>
+      </div>
+      <div>
+        <p class="site-footer__h">Service area</p>
+        <p>Plano, Richardson, Allen, Murphy, Wylie, Garland and Sachse.</p>
+      </div>
+      <div>
+        <p class="site-footer__h">Fine print</p>
+        <p>Photos are royalty-free stock. See <a href="../credits.html">photo credits</a>.</p>
+        <p>&copy; 2026 Blackland Gable Roofing &amp; Exteriors (Sample).</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="storm-dialog" id="stormDialog" aria-labelledby="storm-dialog-title">
+    <div class="storm-dialog__head">
+      <h2 id="storm-dialog-title">Storm loop</h2>
+      <button class="storm-dialog__close" type="button" id="closeStorm">Close<span class="visually-hidden"> storm loop</span></button>
+    </div>
+    <div class="storm-dialog__stage" id="stormStage"></div>
+    <p class="storm-dialog__caption">Time-lapse of storm clouds moving across an open sky. Royalty-free stock video.</p>
+  </dialog>
+
+<!-- REMOVE AT LAUNCH: option switcher -->
+<!-- Copy this block unchanged to the end of <body> on every option page, just before </body>.
+     Per page, move aria-current="page" and the "on" class to that page's own link. Change nothing else.
+     Links are relative to option-a/, option-b/ and option-c/ folders (one level below the site root). -->
+<style class="pv-style">
+  html { scroll-padding-bottom: 6rem; }
+  footer, .site-footer, body > :last-of-type:not(script):not(nav) { padding-bottom: max(env(safe-area-inset-bottom), 5rem); }
+  .pv-switch {
+    position: fixed; left: 8px; bottom: 8px; z-index: 9999;
+    display: flex; gap: 2px; padding: 3px;
+    background: #fff; border: 1px solid #c8ccd2; border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.28);
+    font: 600 14px/1.2 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .pv-switch a {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 44px; padding: 0 14px; border-radius: 7px;
+    color: #111; background: transparent; text-decoration: none; white-space: nowrap;
+  }
+  .pv-switch a:hover { background: #eceef1; }
+  .pv-switch a.on { color: #fff; background: #111; }
+  .pv-switch a:focus-visible { outline: 3px solid #1a73e8; outline-offset: 1px; }
+  @media (max-width: 420px) { .pv-switch a { padding: 0 11px; font-size: 13px; } }
+  @media print { .pv-switch { display: none; } }
+</style>
+<nav class="pv-switch" aria-label="Design options">
+  <a href="../option-a/" class="on" aria-current="page">Option A</a>
+  <a href="../option-b/">Option B</a>
+  <a href="../option-c/">Option C</a>
+</nav>
+<!-- /REMOVE AT LAUNCH -->
+</body>
+</html>
