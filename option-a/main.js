@@ -139,8 +139,11 @@
       if (e.target.closest("a")) { menu.removeAttribute("open"); }
     });
     // Close the menu when focus leaves it, so focus never lands on content hidden under the panel
-    menu.addEventListener("focusout", function (e) {
-      if (!menu.contains(e.relatedTarget)) { menu.removeAttribute("open"); }
+    menu.addEventListener("focusout", function () {
+      // Check one tick later: Safari doesn't focus links on click, so relatedTarget can be null mid-click
+      setTimeout(function () {
+        if (menu.hasAttribute("open") && !menu.contains(document.activeElement)) { menu.removeAttribute("open"); }
+      }, 0);
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && menu.hasAttribute("open")) {
