@@ -104,8 +104,8 @@
     });
   });
 
-  /* ---- Quiet reveal on scroll ---- */
-  var reveals = document.querySelectorAll(".reveal");
+  /* ---- Two scroll moments only: sample chips unveil, and the weight meter fills ---- */
+  var moments = document.querySelectorAll(".specimens, .compare");
   if (!reduceMotion.matches && "IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
@@ -114,10 +114,10 @@
           io.unobserve(entry.target);
         }
       });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
-    reveals.forEach(function (el) { io.observe(el); });
+    }, { rootMargin: "0px 0px -12% 0px", threshold: 0.15 });
+    moments.forEach(function (el) { io.observe(el); });
   } else {
-    reveals.forEach(function (el) { el.classList.add("is-in"); });
+    moments.forEach(function (el) { el.classList.add("is-in"); });
   }
 
   /* ---- Preview form: never sends anything ---- */

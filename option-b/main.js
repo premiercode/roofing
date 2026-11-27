@@ -117,7 +117,7 @@
     });
   }
 
-  /* ---------- Reveal: ledger rules draw in, ticks check ---------- */
+  /* ---------- Reveal: ledger rules draw in. Only rules animate; content is never hidden. ---------- */
   var reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && !reducedMotion.matches) {
     var io = new IntersectionObserver(function (entries) {
